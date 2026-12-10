@@ -1,1518 +1,797 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FOOD & BEVERAGE BUSINESS BUILDER™ | Indonesia's Premier Culinary Business Development Company</title>
-    
-    <!-- SEO Optimization Meta Tags -->
-    <meta name="description" content="F&B Business Builder membantu investor, developer, dan pemilik restoran membangun aset bisnis kuliner premium yang profitable, scalable, dan bervaluasi tinggi sejak 2014.">
-    <meta name="keywords" content="Konsultan F&B Premium, Business Development Kuliner, Feasibility Study Restoran, Arsitektur Coffee Shop, Kontraktor Restoran, Franchise Development Indonesia">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Meta Pixel & Analytics Schema Placeholder -->
-    <meta property="og:title" content="FOOD & BEVERAGE BUSINESS BUILDER™">
-    <meta property="og:description" content="Membangun Mesin Uang di Industri Kuliner Sejak 2014.">
-    <meta property="og:type" content="website">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F&amp;B Business Builder™ | Membangun Bisnis Kuliner yang Menghasilkan, Sejak 2014</title>
+  <meta name="description" content="F&amp;B Business Builder™ membantu investor, developer, dan pemilik usaha membangun bisnis kuliner dari studi kelayakan, arsitektur, konstruksi, SOP, hingga ekspansi waralaba. Sejak 2014." />
+  <meta name="theme-color" content="#0b0a09" />
+  <link rel="canonical" href="https://food-beverage-business-builder.vercel.app/" />
+  <link rel="icon" type="image/png" href="/img/favicon.png" />
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
 
-    <!-- Tailwind CSS & Fonts -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brandBg: '#050505',
-                        brandGold: '#D4AF37',
-                        brandAccent: '#E5C77A',
-                        brandCard: '#0f0f0f',
-                        brandMuted: '#a0a0a0'
-                    },
-                    fontFamily: {
-                        heading: ['"Playfair Display"', 'serif'],
-                        body: ['Inter', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="F&amp;B Business Builder™" />
+  <meta property="og:url" content="https://food-beverage-business-builder.vercel.app/" />
+  <meta property="og:title" content="F&amp;B Business Builder™ — Membangun Mesin Uang di Industri Kuliner" />
+  <meta property="og:description" content="Studi kelayakan, arsitektur, konstruksi, SOP, dan ekspansi bisnis F&amp;B dalam satu sistem. Sejak 2014." />
+  <meta property="og:image" content="https://food-beverage-business-builder.vercel.app/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #050505;
-            color: #ffffff;
-            overflow-x: hidden;
-        }
-        .font-heading {
-            font-family: 'Playfair Display', serif;
-        }
-        /* Custom Premium Glassmorphism */
-        .glass-panel {
-            background: rgba(15, 15, 15, 0.7);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.15);
-        }
-        .glass-panel:hover {
-            border-color: rgba(212, 175, 55, 0.4);
-            box-shadow: 0px 10px 30px rgba(212, 175, 55, 0.05);
-        }
-        /* Luxury Gold Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #050505;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #D4AF37;
-            border-radius: 4px;
-        }
-        /* Gold Particles Background Emulation via CSS animations */
-        .bg-particles {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            overflow: hidden; z-index: 1;
-            pointer-events: none;
-        }
-        .particle {
-            position: absolute;
-            display: block;
-            background: radial-gradient(circle, rgba(229,199,122,0.4) 0%, rgba(0,0,0,0) 70%);
-            border-radius: 50%;
-            animation: floatParticle 25s infinite linear;
-        }
-        @keyframes floatParticle {
-            0% { transform: translateY(100vh) translateX(0) scale(0.5); opacity: 0; }
-            10% { opacity: 0.6; }
-            90% { opacity: 0.6; }
-            100% { transform: translateY(-10vh) translateX(50px) scale(1.2); opacity: 0; }
-        }
-        /* Smooth Loading Animation Overlay */
-        #loader {
-            position: fixed;
-            top:0; left:0; width:100vw; height:100vh;
-            background-color: #050505;
-            z-index: 9999;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            transition: opacity 0.8s ease;
-        }
-    </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/img/interior-resto.webp" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "F&B Business Builder",
+    "description": "Pengembangan bisnis kuliner terintegrasi: studi kelayakan, arsitektur, konstruksi, SOP, dan ekspansi waralaba.",
+    "url": "https://food-beverage-business-builder.vercel.app/",
+    "image": "https://food-beverage-business-builder.vercel.app/img/og-image.jpg",
+    "telephone": "+6282147777570",
+    "email": "kastemarchitecture@gmail.com",
+    "foundingDate": "2014",
+    "founder": { "@type": "Person", "name": "Aditya Rizkyandi" },
+    "parentOrganization": { "@type": "Organization", "name": "PT. Kastem Pilar Perkasa" },
+    "sameAs": ["https://a-architecture-build.vercel.app/", "https://kastem-furniture-jepara.vercel.app/"],
+    "areaServed": ["Jawa", "Bali", "Kalimantan Timur", "IKN Nusantara"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0a09;
+      --bg2: #131210;
+      --line: rgba(255, 255, 255, 0.09);
+      --text: #f4efe6;
+      --muted: rgba(244, 239, 230, 0.62);
+      --dim: rgba(244, 239, 230, 0.4);
+      --gold: #d4a24c;
+      --gold2: #e6bd6e;
+      --serif: 'Playfair Display', Georgia, serif;
+      --sans: 'Inter', system-ui, -apple-system, sans-serif;
+      --wrap: 1200px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-weight: 300; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.12; margin: 0; letter-spacing: -0.01em; }
+    p { margin: 0; }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+    section { scroll-margin-top: 70px; }
+    .sec { padding: 112px 0; }
+    .alt { background: var(--bg2); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-bottom: 20px; }
+    .eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+    .h2 { font-size: clamp(32px, 4.4vw, 50px); }
+    .lead { color: var(--muted); font-size: 16px; max-width: 620px; margin-top: 18px; }
+    .gold { color: var(--gold); }
+    em.gold { font-style: italic; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 28px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; border: 1px solid transparent; cursor: pointer; transition: all .25s; }
+    .btn-gold { background: var(--gold); color: #120f0a; }
+    .btn-gold:hover { background: var(--gold2); }
+    .btn-ghost { border-color: rgba(255,255,255,.25); color: var(--text); background: transparent; }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s ease, transform .9s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* nav */
+    .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .3s, padding .3s, border-color .3s; padding: 20px 0; border-bottom: 1px solid transparent; }
+    .nav.scrolled { background: rgba(11,10,9,.9); backdrop-filter: blur(12px); padding: 12px 0; border-color: var(--line); }
+    .nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; flex-direction: column; line-height: 1; }
+    .brand b { font-family: var(--serif); font-size: 22px; font-weight: 700; letter-spacing: .01em; }
+    .brand b sup { font-size: 10px; color: var(--gold); font-family: var(--sans); }
+    .brand span { font-size: 9px; letter-spacing: .34em; text-transform: uppercase; color: var(--gold); margin-top: 6px; }
+    .menu { display: flex; gap: 28px; }
+    .menu a { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); transition: color .2s; }
+    .menu a:hover { color: var(--text); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .nav-cta .btn { padding: 12px 20px; }
+    .burger { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
+    .burger svg { width: 26px; height: 26px; }
+    .mnav { position: fixed; inset: 0; z-index: 45; background: rgba(11,10,9,.98); display: flex; flex-direction: column; justify-content: center; padding: 0 32px; opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .mnav.open { opacity: 1; pointer-events: auto; }
+    .mnav a { font-family: var(--serif); font-size: 32px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+    .mnav .btn { margin-top: 32px; }
+    @media (max-width: 1080px) { .menu { display: none; } .burger { display: block; } }
+    @media (max-width: 560px) { .nav-cta .btn { display: none; } }
+
+    /* hero */
+    .hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
+    .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); animation: breathe 24s ease-in-out infinite alternate; }
+    @keyframes breathe { to { transform: scale(1.12); } }
+    .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, var(--bg) 4%, rgba(11,10,9,.78) 45%, rgba(11,10,9,.45)); }
+    .hero .wrap { position: relative; z-index: 2; padding-top: 150px; padding-bottom: 56px; width: 100%; }
+    .hero h1 { font-size: clamp(44px, 7.6vw, 96px); max-width: 980px; font-weight: 600; }
+    .hero .sub { margin-top: 28px; max-width: 640px; color: var(--muted); font-size: clamp(15px, 1.6vw, 18px); }
+    .hero .sub strong { color: var(--text); font-weight: 500; }
+    .hero .ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 64px; border-top: 1px solid var(--line); }
+    .stats div { padding: 24px 20px 4px 0; }
+    .stats div + div { border-left: 1px solid var(--line); padding-left: 24px; }
+    .stats b { display: block; font-family: var(--serif); font-size: clamp(24px, 3vw, 34px); font-weight: 600; }
+    .stats small { display: block; color: var(--dim); font-size: 12px; margin-top: 4px; }
+    @media (max-width: 760px) { .stats { grid-template-columns: 1fr 1fr; } .stats div:nth-child(3) { border-left: 0; padding-left: 0; } }
+
+    /* positioning */
+    .split { display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center; }
+    @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: 48px; } }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+    .chips span { border: 1px solid var(--line); padding: 8px 14px; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+    .quote { border-left: 2px solid var(--gold); padding: 6px 0 6px 24px; margin-top: 36px; font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--text); }
+    .imgframe { position: relative; }
+    .imgframe img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+    .imgframe figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 20px 22px; background: linear-gradient(to top, rgba(0,0,0,.85), transparent); font-size: 12px; color: var(--muted); }
+    .imgframe figcaption b { display: block; color: var(--text); font-family: var(--serif); font-size: 18px; font-weight: 600; }
+
+    /* why */
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); margin-top: 56px; border: 1px solid var(--line); }
+    .grid4 > div { background: var(--bg); padding: 36px 28px; }
+    .grid4 .n { font-family: var(--serif); color: var(--gold); font-size: 15px; }
+    .grid4 h3 { font-size: 22px; margin: 18px 0 10px; }
+    .grid4 p { font-size: 14px; color: var(--muted); }
+    @media (max-width: 960px) { .grid4 { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .grid4 { grid-template-columns: 1fr; } }
+
+    /* portfolio */
+    .ph { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 44px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tabs button { background: none; border: 1px solid var(--line); padding: 9px 16px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); cursor: pointer; transition: all .2s; }
+    .tabs button:hover { color: var(--text); border-color: rgba(255,255,255,.3); }
+    .tabs button.on { background: var(--gold); border-color: var(--gold); color: #120f0a; }
+    .featured { display: grid; grid-template-columns: 1.4fr 1fr; background: var(--bg); border: 1px solid var(--line); margin-bottom: 20px; }
+    .featured img { width: 100%; height: 100%; min-height: 340px; object-fit: cover; }
+    .featured .body { padding: 44px 40px; display: flex; flex-direction: column; justify-content: center; }
+    @media (max-width: 860px) { .featured { grid-template-columns: 1fr; } .featured img { min-height: 260px; } .featured .body { padding: 32px 26px; } }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    @media (max-width: 960px) { .cards { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
+    .card { border: 1px solid var(--line); background: var(--bg); padding: 30px 28px; display: flex; flex-direction: column; transition: border-color .25s, transform .25s; }
+    .card:hover { border-color: rgba(212,162,76,.5); transform: translateY(-3px); }
+    .card.hide { display: none; }
+    .tag { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+    .card h3, .featured h3 { font-size: 26px; margin: 12px 0 6px; }
+    .loc { font-size: 13px; color: var(--dim); }
+    .card p.d, .featured p.d { font-size: 14px; color: var(--muted); margin-top: 14px; }
+    .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: auto; padding-top: 24px; }
+    .figs div { border-top: 1px solid var(--line); padding-top: 12px; }
+    .figs small { display: block; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--dim); }
+    .figs b { display: block; font-family: var(--serif); font-size: 18px; font-weight: 600; margin-top: 4px; }
+    .note { margin-top: 28px; font-size: 13px; color: var(--dim); max-width: 760px; }
+
+    /* framework */
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 56px; }
+    .steps > div { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 32px 24px; }
+    .steps .k { font-size: 11px; letter-spacing: .2em; color: var(--gold); text-transform: uppercase; }
+    .steps h3 { font-size: 22px; margin: 14px 0 16px; }
+    .steps ul { list-style: none; padding: 0; margin: 0; font-size: 13.5px; color: var(--muted); }
+    .steps li { padding: 6px 0; border-top: 1px dashed var(--line); }
+    @media (max-width: 1000px) { .steps { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .steps { grid-template-columns: 1fr; } }
+
+    /* founder */
+    .founder { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; background: #000; }
+    .founder img { width: 100%; height: 640px; object-fit: cover; object-position: top; }
+    .founder .body { padding: 64px 56px; }
+    .founder .areas { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0; }
+    .founder .areas span { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; border: 1px solid var(--line); padding: 7px 12px; color: var(--muted); }
+    @media (max-width: 900px) { .founder { grid-template-columns: 1fr; } .founder img { height: 480px; } .founder .body { padding: 40px 24px 72px; } }
+
+    /* simulator */
+    .sim { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 52px; }
+    @media (max-width: 900px) { .sim { grid-template-columns: 1fr; } }
+    .panel { border: 1px solid var(--line); background: var(--bg); padding: 32px; }
+    .fld { margin-bottom: 20px; }
+    .fld label { display: flex; justify-content: space-between; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 6px; }
+    .fld label span { letter-spacing: 0; text-transform: none; font-size: 11px; }
+    .fld input, .fld select { width: 100%; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,.2); padding: 10px 0; font-size: 16px; outline: none; transition: border-color .2s; border-radius: 0; }
+    .fld input:focus, .fld select:focus { border-color: var(--gold); }
+    .fld select option { background: var(--bg2); }
+    .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .assume { margin-top: 8px; padding-top: 18px; border-top: 1px dashed var(--line); }
+    .assume > small { display: block; font-size: 11px; color: var(--gold); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; }
+    .res .big { font-family: var(--serif); font-size: clamp(40px, 5vw, 56px); font-weight: 600; color: var(--gold); line-height: 1; }
+    .res .lbl { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin-bottom: 10px; }
+    .res table { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 14px; }
+    .res th, .res td { text-align: right; padding: 10px 0 10px 8px; border-bottom: 1px solid var(--line); font-weight: 400; }
+    .res th:first-child, .res td:first-child { text-align: left; padding-left: 0; color: var(--muted); }
+    .res thead th { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+    .res td.b { color: var(--text); font-weight: 500; }
+    .warn { margin-top: 18px; font-size: 12px; color: var(--dim); line-height: 1.55; }
+    .flag { margin-top: 16px; padding: 12px 14px; border: 1px solid rgba(212,162,76,.35); font-size: 13px; color: var(--muted); display: none; }
+    .flag.show { display: block; }
+
+    /* services */
+    .fees { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 52px; }
+    .fees > div { background: var(--bg2); padding: 34px 30px; display: flex; flex-direction: column; }
+    .fees h3 { font-size: 22px; }
+    .fees p { font-size: 14px; color: var(--muted); margin: 12px 0 24px; }
+    .fees .price { margin-top: auto; }
+    .fees .price small { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); display: block; }
+    .fees .price b { font-family: var(--serif); font-size: 26px; font-weight: 600; color: var(--gold); }
+    .fees .hl { background: linear-gradient(160deg, #2a2114, var(--bg2)); }
+    @media (max-width: 900px) { .fees { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .fees { grid-template-columns: 1fr; } }
+
+    /* ecosystem */
+    .eco { display: grid; grid-template-columns: 1.2fr 1fr; border: 1px solid var(--line); margin-top: 52px; overflow: hidden; }
+    .eco > a { position: relative; min-height: 420px; display: block; overflow: hidden; }
+    .eco > a img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+    .eco > a:hover img.bg { transform: scale(1.05); }
+    .eco > a::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.92), rgba(0,0,0,.2)); }
+    .eco > a .in { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 36px; }
+    .eco .logo { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .eco .logo img { height: 40px; width: auto; }
+    .eco .logo img + img { height: 20px; }
+    .eco .list { background: var(--bg2); display: flex; flex-direction: column; }
+    .eco .list a { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 26px 30px; border-bottom: 1px solid var(--line); transition: background .2s; }
+    .eco .list a:last-child { border-bottom: 0; }
+    .eco .list a:hover { background: rgba(212,162,76,.06); }
+    .eco .list b { font-family: var(--serif); font-size: 20px; font-weight: 600; display: block; }
+    .eco .list small { color: var(--dim); font-size: 13px; }
+    .eco .list .arr { color: var(--gold); font-size: 20px; flex: none; }
+    @media (max-width: 900px) { .eco { grid-template-columns: 1fr; } .eco > a { min-height: 360px; } }
+
+    /* brief */
+    .brief { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: start; }
+    @media (max-width: 900px) { .brief { grid-template-columns: 1fr; } }
+    .brief form { border: 1px solid var(--line); background: var(--bg2); padding: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; }
+    .brief form .full { grid-column: 1 / -1; }
+    .brief form textarea { width: 100%; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,.2); padding: 10px 0; font-size: 16px; outline: none; resize: none; }
+    @media (max-width: 560px) { .brief form { grid-template-columns: 1fr; padding: 26px; } }
+    .checks { list-style: none; padding: 0; margin: 28px 0 0; color: var(--muted); font-size: 15px; }
+    .checks li { padding: 8px 0 8px 22px; position: relative; }
+    .checks li::before { content: ''; position: absolute; left: 0; top: 17px; width: 7px; height: 7px; background: var(--gold); }
+
+    /* faq */
+    .faq { max-width: 860px; margin: 48px auto 0; border-top: 1px solid var(--line); }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 24px 0; font-family: var(--serif); font-size: clamp(18px, 2vw, 22px); font-weight: 500; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; color: var(--gold); font-family: var(--sans); font-size: 24px; line-height: 1; transition: transform .3s; }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq details p { padding: 0 0 24px; color: var(--muted); max-width: 760px; }
+
+    /* cta + footer */
+    .cta { position: relative; overflow: hidden; text-align: center; padding: 140px 0; }
+    .cta img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .22; }
+    .cta::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(11,10,9,.55), var(--bg) 75%); }
+    .cta .wrap { position: relative; z-index: 2; }
+    .cta h2 { font-size: clamp(36px, 5.5vw, 64px); max-width: 900px; margin: 0 auto; }
+    .cta p { color: var(--muted); max-width: 560px; margin: 22px auto 0; }
+    .cta .ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 40px; }
+    footer { border-top: 1px solid var(--line); padding: 72px 0 36px; background: #070706; }
+    .fgrid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr 1.2fr; gap: 40px; }
+    @media (max-width: 900px) { .fgrid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .fgrid { grid-template-columns: 1fr; } }
+    footer h4 { font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: var(--dim); margin: 0 0 18px; font-weight: 500; }
+    footer ul { list-style: none; padding: 0; margin: 0; font-size: 14px; }
+    footer li { padding: 5px 0; color: var(--muted); }
+    footer li b { color: var(--text); font-weight: 500; display: block; }
+    footer a:hover { color: var(--gold); }
+    .fbot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); margin-top: 56px; padding-top: 28px; font-size: 12px; color: var(--dim); }
+    .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 56px; height: 56px; border-radius: 50%; background: #25d366; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(0,0,0,.4); transition: transform .2s; }
+    .wa-float:hover { transform: scale(1.06); }
+    .wa-float svg { width: 28px; height: 28px; fill: #fff; }
+    @media (prefers-reduced-motion: reduce) { .hero > img { animation: none; } .reveal { opacity: 1; transform: none; transition: none; } }
+  </style>
 </head>
-<body class="antialiased">
+<body>
 
-    <!-- LUXURY LOADING SCREEN -->
-    <div id="loader">
-        <div class="text-center">
-            <h1 class="font-heading text-2xl md:text-3xl tracking-widest text-brandGold font-bold mb-4 animate-pulse">FOOD & BEVERAGE BUSINESS BUILDER™</h1>
-            <div class="w-48 h-[1px] bg-zinc-800 mx-auto relative overflow-hidden">
-                <div class="absolute h-full bg-brandGold w-24 top-0 left-0 animate-[shimmer_1.5s_infinite] ease-in-out" style="animation: shimmer 1.5s infinite; background: linear-gradient(90deg, transparent, #D4AF37, transparent);"></div>
-            </div>
-            <p class="text-zinc-500 text-xs uppercase tracking-widest mt-3 font-medium">Loading Ecosystem Master Room</p>
-        </div>
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#top" class="brand" aria-label="F&amp;B Business Builder — ke atas">
+        <b>F&amp;B Business Builder<sup>™</sup></b>
+        <span>Culinary Business Development</span>
+      </a>
+      <nav class="menu" aria-label="Menu utama">
+        <a href="#pendekatan">Pendekatan</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#framework">Framework</a>
+        <a href="#simulasi">Simulasi</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#ekosistem">Ekosistem</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-gold" data-wa="Halo F&B Business Builder, saya ingin konsultasi strategi bisnis kuliner." href="#" target="_blank" rel="noopener">Konsultasi</a>
+        <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
     </div>
-    <script>
-        window.addEventListener('load', () => {
-            const loader = document.getElementById('loader');
-            setTimeout(() => {
-                loader.style.opacity = '0';
-                setTimeout(() => loader.style.display = 'none', 800);
-            }, 1000);
-        });
-    </script>
+  </header>
+  <div class="mnav" id="mnav">
+    <a href="#pendekatan">Pendekatan</a>
+    <a href="#portofolio">Portofolio</a>
+    <a href="#framework">Framework</a>
+    <a href="#simulasi">Simulasi</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#ekosistem">Ekosistem</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn btn-gold" data-wa="Halo F&B Business Builder, saya ingin konsultasi strategi bisnis kuliner." href="#" target="_blank" rel="noopener">WhatsApp Advisor</a>
+  </div>
 
-    <!-- FLOATING WHATSAPP BUTTON -->
-    <a href="https://wa.me/6282147777570?text=Halo%20F%26B%20Business%20Builder%2C%20saya%20tertarik%20membangun%20bisnis%20kuliner%20dan%20ingin%20konsultasi%20strategi." 
-       target="_blank" 
-       rel="noopener"
-       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300 group">
-        <i class="fab fa-whatsapp text-2xl"></i>
-        <span class="absolute right-16 bg-black/80 text-white text-xs py-1.5 px-3 rounded-lg border border-brandGold/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">Hubungi Advisor</span>
-    </a>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <img src="/img/interior-resto.webp" srcset="/img/interior-resto-sm.webp 800w, /img/interior-resto.webp 1338w" sizes="100vw" alt="Interior restoran karya tim F&amp;B Business Builder" fetchpriority="high" />
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">Culinary Business Development · Sejak 2014</span>
+          <h1>Membangun <em class="gold">mesin uang</em> di industri kuliner.</h1>
+          <p class="sub">
+            Mayoritas bisnis kuliner gagal bukan karena produknya buruk, tetapi karena yang dibangun hanya <strong>restoran</strong>, bukan <strong>sistem bisnis</strong>.
+            Sejak 2014 kami membantu investor dan perusahaan membangun aset F&amp;B yang menghasilkan cashflow jangka panjang, dari studi kelayakan sampai grand opening.
+          </p>
+          <div class="ctas">
+            <a class="btn btn-gold" data-wa="Halo F&B Business Builder, saya ingin menjadwalkan konsultasi strategi untuk bisnis kuliner saya." href="#" target="_blank" rel="noopener">Jadwalkan Konsultasi Strategi →</a>
+            <a class="btn btn-ghost" href="#portofolio">Lihat Portofolio</a>
+          </div>
+        </div>
+        <div class="stats reveal">
+          <div><b>2014</b><small>Mulai membangun bisnis F&amp;B</small></div>
+          <div><b>100+</b><small>Proyek dikerjakan</small></div>
+          <div><b>8+ kota</b><small>Jawa, Bali, Kalimantan</small></div>
+          <div><b>Hulu–hilir</b><small>Studi kelayakan → ekspansi</small></div>
+        </div>
+      </div>
+    </section>
 
-    <!-- PREMIUM NAVIGATION HEADER -->
-    <header class="fixed top-0 left-0 w-full z-40 bg-brandBg/80 backdrop-blur-md border-b border-zinc-900 px-6 py-4 md:px-12 flex justify-between items-center">
+    <!-- PENDEKATAN -->
+    <section class="sec" id="pendekatan">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Pendekatan</span>
+          <h2 class="h2">Kami membangun ekosistem bisnis, <span class="gold">bukan sekadar restoran indah.</span></h2>
+          <p class="lead">
+            Investor, developer, pemilik restoran, coffee chain, hotel, dan kawasan wisata bekerja dengan kami untuk membangun bisnis F&amp;B yang menguntungkan, bisa diduplikasi, dan bernilai tinggi.
+            Strategi, angka, ruang, dan operasional dirancang dalam satu sistem oleh satu tim.
+          </p>
+          <div class="chips">
+            <span>Business Strategy</span><span>Feasibility Study</span><span>Architecture</span><span>Interior Design</span><span>Construction</span><span>Branding</span><span>SOP Development</span><span>Franchise Development</span><span>Expansion</span>
+          </div>
+          <p class="quote">"Kemewahan adalah ketepatan eksekusi yang berjalan di atas sistem yang benar."</p>
+        </div>
+        <figure class="imgframe reveal" style="margin:0">
+          <img src="/img/sanca-interior.webp" alt="Interior The Sanca, Jatirogo" loading="lazy" />
+          <figcaption><b>The Sanca</b>Jatirogo, Tuban — desain &amp; pembangunan restoran</figcaption>
+        </figure>
+      </div>
+      <div class="wrap">
+        <div class="grid4">
+          <div class="reveal"><span class="n">01</span><h3>Pola pikir bisnis</h3><p>Setiap keputusan desain diuji terhadap angka: kapasitas, perputaran kursi, biaya operasional, dan target margin.</p></div>
+          <div class="reveal"><span class="n">02</span><h3>Satu tim, hulu ke hilir</h3><p>Studi kelayakan, perancangan, konstruksi, sampai grand opening ditangani tanpa putus koordinasi.</p></div>
+          <div class="reveal"><span class="n">03</span><h3>Praktisi lapangan</h3><p>Arsitek, manajemen konstruksi, penyusun SOP, dan tim operasional yang sudah membangun dan menjalankan puluhan outlet.</p></div>
+          <div class="reveal"><span class="n">04</span><h3>Siap direplikasi</h3><p>Standar operasional, rantai pasok, dan dokumen dirancang sejak awal agar outlet berikutnya bisa dibuka lebih cepat.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTOFOLIO -->
+    <section class="sec alt" id="portofolio">
+      <div class="wrap">
+        <div class="ph reveal">
+          <div>
+            <span class="eyebrow">Portofolio</span>
+            <h2 class="h2">Proyek &amp; venture terpilih</h2>
+          </div>
+          <div class="tabs" role="tablist">
+            <button class="on" data-f="all">Semua</button>
+            <button data-f="cafe">Coffee &amp; Resto</button>
+            <button data-f="dest">Destinasi &amp; Kawasan</button>
+            <button data-f="franchise">Waralaba</button>
+          </div>
+        </div>
+
+        <article class="featured reveal card-f" data-c="cafe">
+          <img src="/img/sanca-night.webp" srcset="/img/sanca-night-sm.webp 800w, /img/sanca-night.webp 1600w" sizes="(min-width:860px) 60vw, 100vw" alt="Fasad The Sanca di malam hari" loading="lazy" />
+          <div class="body">
+            <span class="tag">Restoran · Design &amp; Build</span>
+            <h3>The Sanca</h3>
+            <span class="loc">Jatirogo, Tuban</span>
+            <p class="d">Restoran dengan fasad dan interior kayu tropis. Dikerjakan menyeluruh dari desain arsitektur, interior, hingga konstruksi.</p>
+            <div class="figs"><div><small>Lingkup</small><b>Desain + Bangun</b></div><div><small>Status</small><b>Berjalan</b></div></div>
+          </div>
+        </article>
+
+        <div class="cards" id="cards">
+          <article class="card reveal" data-c="cafe"><span class="tag">Coffee Chain</span><h3>K Coffee Hub</h3><span class="loc">Semarang 2019 · Yogyakarta 2020 &amp; 2022 · Pekalongan 2023</span><p class="d">Pengembangan jaringan kedai kopi multi-kota.</p><div class="figs"><div><small>Investasi</small><b>Rp3,0 M</b></div><div><small>Proyeksi BEP</small><b>14 bulan</b></div></div></article>
+          <article class="card reveal" data-c="cafe"><span class="tag">Boutique Cafe</span><h3>Duds Coffee</h3><span class="loc">Semarang · 2025</span><p class="d">Konsep ruang premium untuk kafe butik, luas bersih 150 m².</p><div class="figs"><div><small>Investasi</small><b>Rp0,8 M</b></div><div><small>Proyeksi BEP</small><b>8 bulan</b></div></div></article>
+          <article class="card reveal" data-c="cafe"><span class="tag">Lifestyle Space</span><h3>Tenno Vibes Coffee</h3><span class="loc">Semarang · 2025</span><p class="d">Ruang komunitas anak muda, luas 400 m².</p><div class="figs"><div><small>Investasi</small><b>Rp1,0 M</b></div><div><small>Proyeksi BEP</small><b>14 bulan</b></div></div></article>
+          <article class="card reveal" data-c="cafe"><span class="tag">Coffee Roastery Destination</span><h3>Ranting Coffee</h3><span class="loc">Jepara · 2025</span><p class="d">Kafe taman bergaya industrial, luas bersih 800 m².</p><div class="figs"><div><small>Investasi</small><b>Rp0,4 M</b></div><div><small>Proyeksi BEP</small><b>18 bulan</b></div></div></article>
+          <article class="card reveal" data-c="dest"><span class="tag">Destinasi Wisata</span><h3>Waterpark Ibu Kota Ngabul</h3><span class="loc">Jepara · 2024</span><p class="d">Kawasan terpadu waterpark, retail, dan lifestyle seluas 20.000 m².</p><div class="figs"><div><small>Investasi tahap 1</small><b>Rp83,7 M</b></div><div><small>Status</small><b>Tahap operasional</b></div></div></article>
+          <article class="card reveal" data-c="dest"><span class="tag">Commercial Lifestyle Hub</span><h3>Coolspace</h3><span class="loc">Semarang · 2023</span><p class="d">Food mall multi-tenant seluas 4.000 m².</p><div class="figs"><div><small>Nilai total</small><b>Rp58,7 M</b></div><div><small>Status</small><b>Beroperasi</b></div></div></article>
+          <article class="card reveal" data-c="dest"><span class="tag">Eco Retail · Kajian</span><h3>Mall Alam IKN</h3><span class="loc">Samboja, Kutai Kartanegara · 2026</span><p class="d">Konsep culinary mall terbuka di kawasan penyangga IKN, proyeksi luas 90.000 m².</p><div class="figs"><div><small>Tahap</small><b>Perencanaan</b></div><div><small>Status</small><b>Studi kelayakan</b></div></div></article>
+          <article class="card reveal" data-c="dest"><span class="tag">Destinasi Wisata · Proposal</span><h3>Bali Islamic Tourism</h3><span class="loc">Jembrana, Bali · 2020</span><p class="d">Masterplan desa wisata dan destinasi lifestyle.</p><div class="figs"><div><small>Nilai rencana</small><b>Rp223,4 M</b></div><div><small>Tahap</small><b>Proposal strategis</b></div></div></article>
+          <article class="card reveal" data-c="franchise"><span class="tag">Franchise</span><h3>Coffee Bear</h3><span class="loc">Rencana ekspansi nasional · 2025</span><p class="d">Blueprint ekspansi dan standarisasi operasional untuk jaringan outlet.</p><div class="figs"><div><small>Target</small><b>12 outlet</b></div><div><small>Lingkup</small><b>Standarisasi</b></div></div></article>
+          <article class="card reveal" data-c="dest"><span class="tag">Wisata Air</span><h3>Danuwo Waterpark</h3><span class="loc">Simo, Boyolali · 2018</span><p class="d">Perencanaan dan pembangunan kawasan wisata air.</p><div class="figs"><div><small>Nilai total</small><b>Rp22 M</b></div><div><small>Status</small><b>Terbangun</b></div></div></article>
+          <article class="card reveal" data-c="cafe"><span class="tag">Mountain Cafe</span><h3>Pondok Kopi</h3><span class="loc">Bandungan · 2017</span><p class="d">Kafe alam di dataran tinggi dengan tata ruang yang menyesuaikan kontur.</p><div class="figs"><div><small>Investasi</small><b>Rp2 M</b></div><div><small>Status</small><b>Terbangun</b></div></div></article>
+          <a class="card reveal" data-c="all" href="#brief" style="justify-content:center;background:linear-gradient(160deg,#2a2114,var(--bg))"><span class="tag">Dan masih banyak lagi</span><h3>Proyek di bawah NDA</h3><p class="d">Sebagian brand dan proyek korporasi tidak kami tampilkan. Detailnya bisa dibahas setelah perjanjian kerahasiaan.</p><span class="gold" style="margin-top:22px;font-size:12px;letter-spacing:.16em;text-transform:uppercase">Diskusikan proyek Anda →</span></a>
+        </div>
+        <p class="note reveal">Proyeksi BEP adalah target pada saat perencanaan, bukan jaminan hasil. Sebagian brand dan proyek korporasi tidak kami tampilkan karena terikat perjanjian kerahasiaan (NDA).</p>
+      </div>
+    </section>
+
+    <!-- FRAMEWORK -->
+    <section class="sec" id="framework">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">Business Builder Framework™</span>
+          <h2 class="h2">Lima tahap dari ide sampai ekspansi</h2>
+          <p class="lead">Setiap tahap menghasilkan dokumen dan keputusan yang jelas, sehingga investor tahu persis apa yang dibangun dan berapa biayanya.</p>
+        </div>
+        <div class="steps">
+          <div class="reveal"><span class="k">01 · Discover</span><h3>Riset &amp; Kelayakan</h3><ul><li>Riset pasar &amp; lokasi</li><li>Studi kelayakan finansial</li><li>Analisis risiko &amp; ROI</li><li>Pemetaan kompetitor</li></ul></div>
+          <div class="reveal"><span class="k">02 · Design</span><h3>Brand &amp; Ruang</h3><ul><li>Strategi brand</li><li>Arsitektur &amp; interior</li><li>Layout dapur komersial</li><li>Alur pengalaman pelanggan</li></ul></div>
+          <div class="reveal"><span class="k">03 · Build</span><h3>Konstruksi</h3><ul><li>Manajemen konstruksi</li><li>Pengadaan &amp; vendor</li><li>Furniture custom Jepara</li><li>Kontrol biaya &amp; Kurva-S</li></ul></div>
+          <div class="reveal"><span class="k">04 · Operate</span><h3>Sistem Operasional</h3><ul><li>Penyusunan SOP</li><li>Rekrutmen tim inti</li><li>Training pra-pembukaan</li><li>Kontrol food cost</li></ul></div>
+          <div class="reveal"><span class="k">05 · Scale</span><h3>Ekspansi</h3><ul><li>Struktur waralaba</li><li>Lisensi merek</li><li>Peta ekspansi multi-kota</li><li>Dokumen untuk investor</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder" class="founder">
+      <img src="/img/aditya.webp" srcset="/img/aditya-sm.webp 450w, /img/aditya.webp 900w" sizes="(min-width:900px) 45vw, 100vw" alt="Aditya Rizkyandi, Founder &amp; Chief Advisor" loading="lazy" />
+      <div class="body reveal">
+        <span class="eyebrow">Founder &amp; Chief Advisor</span>
+        <h2 class="h2">Aditya Rizkyandi</h2>
+        <p class="lead">
+          Dibangun oleh praktisi, bukan teori. Sejak 2014 Aditya merancang, membangun, dan menjalankan puluhan cafe dan restoran dengan model terintegrasi:
+          ia mendesain sebagai arsitek, membangun sebagai kontraktor, menyiapkan furniture sendiri, lalu tim yang sama menjalankan operasionalnya.
+        </p>
+        <p class="lead" style="margin-top:14px">Arsitek bersertifikat dengan SKK Ahli Madya Teknik Bangunan Gedung, dan principal architect di ADITYARCH Studio &amp; Build.</p>
+        <div class="areas"><span>F&amp;B Development</span><span>Construction Management</span><span>Commercial Architecture</span><span>Feasibility Study</span><span>Branding</span><span>Tourism Development</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:14px">
+          <a class="btn btn-gold" data-wa="Halo Pak Aditya, saya ingin berdiskusi tentang rencana bisnis F&B saya." href="#" target="_blank" rel="noopener">Diskusi dengan Aditya →</a>
+          <a class="btn btn-ghost" href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">Profil di ADITYARCH ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULASI -->
+    <section class="sec alt" id="simulasi">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">Simulasi Investasi</span>
+          <h2 class="h2">Hitung kasar sebelum membangun</h2>
+          <p class="lead">Masukkan rencana Anda. Semua asumsi terlihat dan bisa diubah, dan hasilnya dihitung apa adanya tanpa dibulatkan agar terlihat bagus. Angka finalnya kita uji bersama di studi kelayakan.</p>
+        </div>
+        <div class="sim">
+          <form class="panel reveal" id="simForm" onsubmit="return false">
+            <div class="fld"><label for="sCap">Modal investasi (Rp)</label><input id="sCap" inputmode="numeric" value="1.500.000.000" /></div>
+            <div class="row2">
+              <div class="fld"><label for="sType">Jenis usaha</label>
+                <select id="sType"><option value="coffee">Coffee shop</option><option value="resto">Restoran</option><option value="dest">Destinasi / resort F&amp;B</option></select></div>
+              <div class="fld"><label for="sSeg">Segmen</label>
+                <select id="sSeg"><option value="mid">Menengah</option><option value="prem">Premium</option><option value="mass">Massal</option></select></div>
+            </div>
+            <div class="row2">
+              <div class="fld"><label for="sArea">Luas area makan <span>m²</span></label><input id="sArea" inputmode="numeric" value="200" /></div>
+              <div class="fld"><label for="sDays">Hari buka / bulan</label><input id="sDays" inputmode="numeric" value="30" /></div>
+            </div>
+            <div class="assume">
+              <small>Asumsi (ubah sesuai rencana Anda)</small>
+              <div class="row2">
+                <div class="fld"><label for="sSeat">Kursi <span>±1,6 m²/kursi</span></label><input id="sSeat" inputmode="numeric" /></div>
+                <div class="fld"><label for="sTurn">Perputaran kursi / hari</label><input id="sTurn" inputmode="decimal" /></div>
+              </div>
+              <div class="row2">
+                <div class="fld"><label for="sSpend">Belanja rata-rata / tamu (Rp)</label><input id="sSpend" inputmode="numeric" /></div>
+                <div class="fld"><label for="sMargin">Margin bersih <span>%</span></label><input id="sMargin" inputmode="decimal" /></div>
+              </div>
+            </div>
+          </form>
+
+          <div class="panel res reveal" aria-live="polite">
+            <div class="lbl">Estimasi balik modal (skenario dasar)</div>
+            <div class="big" id="rBep">–</div>
+            <table>
+              <thead><tr><th></th><th>Konservatif</th><th>Dasar</th><th>Optimis</th></tr></thead>
+              <tbody>
+                <tr><td>Tamu / hari</td><td id="c0"></td><td class="b" id="c1"></td><td id="c2"></td></tr>
+                <tr><td>Omzet / bulan</td><td id="o0"></td><td class="b" id="o1"></td><td id="o2"></td></tr>
+                <tr><td>Laba bersih / bulan</td><td id="l0"></td><td class="b" id="l1"></td><td id="l2"></td></tr>
+                <tr><td>Balik modal</td><td id="b0"></td><td class="b" id="b1"></td><td id="b2"></td></tr>
+                <tr><td>ROI / tahun</td><td id="r0"></td><td class="b" id="r1"></td><td id="r2"></td></tr>
+              </tbody>
+            </table>
+            <div class="flag" id="rFlag"></div>
+            <p class="warn">Konservatif: okupansi 70% dari dasar dan margin −3 poin. Optimis: okupansi 115% dan margin +2 poin. Ini simulasi indikatif, bukan proyeksi keuangan atau saran investasi. Hasil nyata bergantung pada lokasi, konsep, harga sewa, dan eksekusi.</p>
+            <a class="btn btn-gold" id="simWa" href="#" target="_blank" rel="noopener" style="margin-top:22px;width:100%">Diskusikan hasil ini →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYANAN -->
+    <section class="sec" id="layanan">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">Layanan &amp; Biaya</span>
+          <h2 class="h2">Ambil satu modul, atau seluruh sistem</h2>
+          <p class="lead">Harga mulai dari berikut ini, dan nilai final disesuaikan dengan skala serta lingkup proyek.</p>
+        </div>
+        <div class="fees">
+          <div class="reveal"><h3>Feasibility Study</h3><p>Uji kelayakan finansial lokasi, zonasi &amp; perizinan, serta pemetaan risiko pasar.</p><div class="price"><small>Mulai dari</small><b>Rp15 juta</b></div></div>
+          <div class="reveal"><h3>Business Development</h3><p>Blueprint finansial, menu engineering dan food cost, serta strategi rantai pasok.</p><div class="price"><small>Mulai dari</small><b>Rp25 juta</b></div></div>
+          <div class="reveal"><h3>Architecture &amp; Interior</h3><p>Gambar kerja, render 3D, dan layout dapur komersial yang efisien dan higienis.</p><div class="price"><small>Mulai dari</small><b>Rp50 juta</b></div></div>
+          <div class="reveal"><h3>Construction Management</h3><p>Pengawasan pembangunan berkala, kontrol mutu, dan audit jadwal &amp; biaya.</p><div class="price"><small>Mulai dari</small><b>Rp100 juta</b></div></div>
+          <div class="reveal"><h3>Franchise Development</h3><p>Struktur waralaba, manual SOP, dan sistem kontrol mutu antar-cabang.</p><div class="price"><small>Mulai dari</small><b>Rp100 juta</b></div></div>
+          <div class="reveal hl"><h3>Turnkey F&amp;B Builder</h3><p>Terima kunci dari nol sampai pembukaan outlet: kelayakan, desain, bangun, SOP, tim.</p><div class="price"><small>Skema</small><b>Proposal khusus</b></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EKOSISTEM -->
+    <section class="sec alt" id="ekosistem">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="eyebrow">Ekosistem</span>
+          <h2 class="h2">Satu grup, dari angka sampai bangunan</h2>
+          <p class="lead">F&amp;B Business Builder bekerja bersama ADITYARCH Studio &amp; Build dan Kastem Furniture Jepara di bawah PT. Kastem Pilar Perkasa, jadi strategi bisnis, arsitektur, konstruksi, dan furniture tidak perlu dicari terpisah.</p>
+        </div>
+        <div class="eco reveal">
+          <a href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">
+            <img class="bg" src="/img/joglo-sm.webp" alt="" aria-hidden="true" loading="lazy" />
+            <div class="in">
+              <div class="logo"><img src="/img/adityarch-mark.png" alt="" aria-hidden="true" /><img src="/img/adityarch-wordmark.png" alt="adityarch." /></div>
+              <h3 style="font-size:30px">ADITYARCH Studio &amp; Build</h3>
+              <p style="color:var(--muted);margin-top:10px;max-width:440px">Arsitektur, konstruksi, interior, dan custom furniture. Lini yang merancang dan membangun outlet Anda.</p>
+              <span class="btn btn-gold" style="margin-top:22px">Kunjungi ADITYARCH ↗</span>
+            </div>
+          </a>
+          <div class="list">
+            <a href="https://a-architecture-build.vercel.app/#portofolio" target="_blank" rel="noopener"><div><b>Portofolio arsitektur</b><small>Restoran, hotel, villa, masterplan</small></div><span class="arr">↗</span></a>
+            <a href="https://kastem-furniture-jepara.vercel.app/" target="_blank" rel="noopener"><div><b>Kastem Furniture Jepara</b><small>Workshop furniture kayu solid &amp; rotan, katalog 2027</small></div><span class="arr">↗</span></a>
+            <a href="https://a-architecture-build.vercel.app/#kantor" target="_blank" rel="noopener"><div><b>Studio &amp; workshop</b><small>Jakarta · Semarang · Jepara · Balikpapan</small></div><span class="arr">↗</span></a>
+            <a href="#brief"><div><b>Feasibility &amp; investor memorandum</b><small>Dokumen untuk keputusan dan pendanaan</small></div><span class="arr">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRIEF -->
+    <section class="sec" id="brief">
+      <div class="wrap brief">
+        <div class="reveal">
+          <span class="eyebrow">Brief &amp; Company Profile</span>
+          <h2 class="h2">Ceritakan rencana Anda</h2>
+          <p class="lead">Isi brief singkat ini. Brief terkirim ke WhatsApp advisor kami, lalu kami balas dengan langkah awal. Company profile juga bisa diminta lewat form yang sama.</p>
+          <ul class="checks">
+            <li>Konsultasi awal gratis</li>
+            <li>Company profile dikirim via WhatsApp atau email</li>
+            <li>Data Anda hanya dipakai untuk menghubungi Anda</li>
+          </ul>
+          <p style="margin-top:26px;color:var(--dim);font-size:14px">Atau email ke <a class="gold" href="mailto:kastemarchitecture@gmail.com?subject=Brief%20Proyek%20F%26B">kastemarchitecture@gmail.com</a></p>
+        </div>
+        <form class="reveal" id="briefForm">
+          <div class="fld full"><label for="bNama">Nama</label><input id="bNama" required autocomplete="name" placeholder="Nama Anda" /></div>
+          <div class="fld"><label for="bPeran">Anda adalah</label>
+            <select id="bPeran" required><option value="" disabled selected>Pilih</option><option>Investor</option><option>Pemilik usaha F&amp;B</option><option>Developer / pengelola kawasan</option><option>Hotel / resort</option><option>Korporasi</option></select></div>
+          <div class="fld"><label for="bJenis">Rencana</label>
+            <select id="bJenis" required><option value="" disabled selected>Pilih</option><option>Outlet baru</option><option>Ekspansi / cabang</option><option>Restrukturisasi bisnis merugi</option><option>Waralaba</option><option>Kawasan / destinasi</option></select></div>
+          <div class="fld"><label for="bKota">Kota / lokasi</label><input id="bKota" required placeholder="mis. Balikpapan" /></div>
+          <div class="fld"><label for="bModal">Kisaran modal</label>
+            <select id="bModal"><option value="">Opsional</option><option>&lt; Rp500 juta</option><option>Rp500 juta – 2 M</option><option>Rp2 – 10 M</option><option>&gt; Rp10 M</option></select></div>
+          <div class="fld full"><label for="bCatatan">Catatan</label><textarea id="bCatatan" rows="3" placeholder="Konsep, target pasar, timeline…"></textarea></div>
+          <div class="fld full" style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+            <input type="checkbox" id="bCp" style="width:auto" /><label for="bCp" style="margin:0;text-transform:none;letter-spacing:0;font-size:14px;color:var(--muted)">Kirimkan juga company profile</label>
+          </div>
+          <div class="full"><button class="btn btn-gold" type="submit" style="width:100%">Kirim via WhatsApp →</button></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec alt" id="faq">
+      <div class="wrap">
+        <div class="reveal" style="text-align:center">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="h2">Yang sering ditanyakan</h2>
+        </div>
+        <div class="faq">
+          <details><summary>Apakah ini konsultan interior biasa?</summary><p>Bukan. Kami menangani bisnisnya secara utuh: studi kelayakan, arsitektur dan dapur komersial, pengawasan konstruksi, SOP, hingga rencana ekspansi. Desain hanyalah satu bagian dari sistem.</p></details>
+          <details><summary>Proyek skala apa yang bisa ditangani?</summary><p>Mulai dari kafe butik dengan modal ratusan juta sampai kawasan destinasi dan food mall bernilai puluhan miliar rupiah.</p></details>
+          <details><summary>Apakah bisa jasa arsitektur saja tanpa konstruksi?</summary><p>Bisa. Setiap modul dapat diambil terpisah. Untuk arsitektur dan interior, mulai dari Rp50 juta. Perancangan dan pembangunan fisik dikerjakan bersama ADITYARCH Studio &amp; Build.</p></details>
+          <details><summary>Berapa lama membangun sebuah coffee shop?</summary><p>Untuk coffee shop standar, umumnya 2–4 bulan pengerjaan fisik setelah desain final, tergantung luas dan kondisi lokasi.</p></details>
+          <details><summary>Bisa membantu bisnis kuliner yang sedang merugi?</summary><p>Bisa. Kami audit operasional, food cost, harga jual, dan positioning untuk menemukan kebocoran, lalu menyusun rencana perbaikan.</p></details>
+          <details><summary>Apakah menu engineering menghitung food cost?</summary><p>Ya. Resep dirinci sampai satuan gram agar margin kotor tiap menu terukur dan bisa dijaga konsisten.</p></details>
+          <details><summary>Apakah paket Turnkey termasuk rekrutmen tim?</summary><p>Ya. Paket Turnkey mencakup rekrutmen posisi inti (kepala dapur, barista, store manager) dan training sebelum pembukaan.</p></details>
+          <details><summary>Bagaimana progres konstruksi dipantau?</summary><p>Dengan laporan mingguan dan Kurva-S yang membandingkan progres fisik dengan rencana dan anggaran.</p></details>
+          <details><summary>Apakah biaya studi kelayakan bisa diperhitungkan jika lanjut Turnkey?</summary><p>Dalam skema kontrak tertentu, biaya studi kelayakan dapat diperhitungkan sebagai pengurang nilai paket. Detailnya dibahas saat penawaran.</p></details>
+          <details><summary>Wilayah mana yang dilayani?</summary><p>Jawa, Bali, dan Kalimantan termasuk kawasan penyangga IKN. Studio kami berada di Jakarta, Semarang, Jepara, dan Balikpapan.</p></details>
+          <details><summary>Bagaimana kerahasiaan rencana bisnis kami?</summary><p>Kami siap menandatangani perjanjian kerahasiaan (NDA) sebelum data finansial dan konsep bisnis Anda dibuka.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <img src="/img/interior-cafe-sm.webp" alt="" aria-hidden="true" loading="lazy" />
+      <div class="wrap reveal">
+        <h2>Bangun aset kuliner yang menghasilkan <em class="gold">bertahun-tahun.</em></h2>
+        <p>Kami tidak sekadar menjual desain. Kami membangun sistem bisnis yang menghasilkan.</p>
+        <div class="ctas">
+          <a class="btn btn-gold" data-wa="Halo F&B Business Builder, saya ingin menjadwalkan konsultasi strategi untuk bisnis kuliner saya." href="#" target="_blank" rel="noopener">Jadwalkan Konsultasi Strategi →</a>
+          <a class="btn btn-ghost" href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">Lihat ADITYARCH ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fgrid">
         <div>
-            <a href="#" class="font-heading text-lg md:text-xl font-bold tracking-tight text-white flex items-center gap-2">
-                <span class="text-brandGold font-black">F&B</span> BUSINESS BUILDER<span class="text-xs text-brandGold relative -top-2">™</span>
-            </a>
+          <a href="#top" class="brand"><b>F&amp;B Business Builder<sup>™</sup></b><span>Culinary Business Development</span></a>
+          <p style="color:var(--dim);font-size:14px;margin-top:20px;max-width:320px">Membangun bisnis kuliner yang menghasilkan, sejak 2014. Bagian dari ekosistem PT. Kastem Pilar Perkasa.</p>
         </div>
-        <nav class="hidden lg:flex items-center gap-8 text-xs uppercase tracking-widest text-zinc-300 font-medium">
-            <a href="#positioning" class="hover:text-brandGold transition-colors">Positioning</a>
-            <a href="#framework" class="hover:text-brandGold transition-colors">Framework</a>
-            <a href="#portfolio" class="hover:text-brandGold transition-colors">Portfolio</a>
-            <a href="#founder" class="hover:text-brandGold transition-colors">Practitioner</a>
-            <a href="#calculator" class="hover:text-brandGold transition-colors">ROI Engine</a>
-            <a href="#services" class="hover:text-brandGold transition-colors">Services</a>
-        </nav>
         <div>
-            <a href="#calculator" class="hidden sm:inline-block border border-brandGold text-brandGold text-xs uppercase tracking-widest px-5 py-2.5 rounded-sm hover:bg-brandGold hover:text-black font-semibold transition-all duration-300">
-                Strategic Assessment
-            </a>
+          <h4>Ekosistem</h4>
+          <ul>
+            <li><a href="https://a-architecture-build.vercel.app/" target="_blank" rel="noopener">ADITYARCH Studio &amp; Build ↗</a></li>
+            <li><a href="https://kastem-furniture-jepara.vercel.app/" target="_blank" rel="noopener">Kastem Furniture Jepara ↗</a></li>
+          </ul>
+          <h4 style="margin-top:28px">Kontak</h4>
+          <ul>
+            <li><a data-wa="Halo F&B Business Builder, saya ingin konsultasi." href="#" target="_blank" rel="noopener">WhatsApp +62 821 4777 7570</a></li>
+            <li><a href="mailto:kastemarchitecture@gmail.com">kastemarchitecture@gmail.com</a></li>
+          </ul>
         </div>
-    </header>
-
-    <!-- HERO SECTION (Full Screen Cinematic Cinematic Cinematic) -->
-    <section class="relative h-screen flex items-center justify-center overflow-hidden pt-20">
-        <!-- Background Grid & Dynamic Pseudo-Video Ambient Overlay -->
-        <div class="absolute inset-0 z-0">
-            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-brandBg/75 to-brandBg z-10"></div>
-            <!-- Dynamic Placeholder Stock Video Loop Simulation with Imagery Canvas -->
-            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover opacity-35 object-center mix-blend-luminosity" alt="Luxury Culinary Architecture Assets">
+        <div>
+          <h4>Studio</h4>
+          <ul>
+            <li><b>Jakarta</b>Jl. H. Baun, Lebak Bulus, Jakarta Selatan</li>
+            <li><b>Semarang</b>Jl. Gajahmada No.49, Kota Semarang</li>
+          </ul>
         </div>
-
-        <div class="bg-particles">
-            <div class="particle" style="width:4px; height:4px; top:20%; left:15%; animation-delay:0s;"></div>
-            <div class="particle" style="width:6px; height:6px; top:60%; left:45%; animation-delay:4s;"></div>
-            <div class="particle" style="width:3px; height:3px; top:40%; left:75%; animation-delay:2s;"></div>
-            <div class="particle" style="width:5px; height:5px; top:80%; left:85%; animation-delay:7s;"></div>
+        <div>
+          <h4>&nbsp;</h4>
+          <ul>
+            <li><b>Jepara</b>Jl. Mulyoharjo, Jepara (workshop furniture)</li>
+            <li><b>Balikpapan</b>Jl. Mulawarman, Lamaru, Balikpapan Timur</li>
+          </ul>
         </div>
-
-        <div class="relative z-20 text-center px-4 max-w-5xl mx-auto mt-8">
-            <div class="inline-block border border-brandGold/30 bg-brandGold/5 text-brandGold font-mono text-xs uppercase tracking-[0.3em] px-4 py-1.5 rounded-full mb-6">
-                Indonesia's Premier Culinary Business Development Company
-            </div>
-            <h1 class="font-heading text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight text-white leading-tight mb-6">
-                Membangun <span class="text-brandGold italic">Mesin Uang</span><br>di Industri Kuliner
-            </h1>
-            <p class="text-zinc-400 font-mono text-xs md:text-sm uppercase tracking-widest mb-4 font-semibold text-brandAccent">
-                Membangun Mesin Uang di Industri Kuliner Sejak 2014
-            </p>
-            <p class="text-zinc-300 text-sm md:text-base max-w-2xl mx-auto font-light leading-relaxed mb-10">
-                Mayoritas bisnis kuliner gagal bukan karena produknya buruk. Mereka gagal karena membangun <span class="text-white font-medium underline decoration-brandGold">restoran</span>, bukan membangun <span class="text-brandGold font-medium">sistem bisnis</span>. Sejak 2014 kami membantu investor dan perusahaan mengembangkan aset bisnis F&B yang menghasilkan cashflow jangka panjang.
-            </p>
-
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
-                <a href="https://wa.me/6282147777570?text=Halo%20F%26B%20Business%20Builder%2C%20saya%20tertarik%20membangun%20bisnis%20kuliner%20dan%20ingin%20konsultasi%20strategi." 
-                   target="_blank" rel="noopener"
-                   class="w-full sm:w-auto bg-brandGold text-black font-semibold text-xs uppercase tracking-widest px-8 py-4 rounded-sm shadow-xl hover:bg-brandAccent transition-all duration-300">
-                    Jadwalkan Konsultasi Strategi
-                </a>
-                <a href="#lead-magnet" 
-                   class="w-full sm:w-auto border border-zinc-700 bg-zinc-900/40 text-white font-medium text-xs uppercase tracking-widest px-8 py-4 rounded-sm hover:bg-zinc-900 transition-all duration-300 backdrop-blur-sm">
-                    Unduh Company Profile
-                </a>
-            </div>
-
-            <!-- Animated Stat Counter Block -->
-            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-20 pt-10 border-t border-zinc-900 max-w-4xl mx-auto">
-                <div class="p-2">
-                    <div class="font-heading text-2xl md:text-3xl text-brandGold font-bold">100+</div>
-                    <div class="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Projects Done</div>
-                </div>
-                <div class="p-2">
-                    <div class="font-heading text-2xl md:text-3xl text-brandGold font-bold">12+</div>
-                    <div class="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Years Experience</div>
-                </div>
-                <div class="p-2">
-                    <div class="font-heading text-2xl md:text-3xl text-brandGold font-bold">20+</div>
-                    <div class="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Cities Penetrated</div>
-                </div>
-                <div class="p-2">
-                    <div class="font-heading text-2xl md:text-3xl text-brandGold font-bold">Rp50 M+</div>
-                    <div class="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Value Managed</div>
-                </div>
-                <div class="p-2 class='col-span-2 md:col-span-1'">
-                    <div class="font-heading text-2xl md:text-3xl text-brandGold font-bold">95%</div>
-                    <div class="text-[10px] uppercase tracking-widest text-zinc-500 mt-1">Client Satisfaction</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- POSITIONING / MANIFESTO SECTION -->
-    <section id="positioning" class="py-24 px-6 md:px-12 bg-black relative z-20 border-t border-zinc-900">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <div class="lg:col-span-5">
-                    <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Elite Market Positioning</span>
-                    <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 text-white leading-tight">
-                        Kami Membantu Investor Membangun Ekosistem Bisnis Terintegrasi, Bukan Sekadar Restoran Indah.
-                    </h2>
-                    <p class="text-zinc-400 text-sm mt-4 leading-relaxed font-light">
-                        Kami membantu investor, developer, pemilik restoran, coffee chain, hotel, dan kawasan wisata membangun bisnis F&B yang profitable, scalable, dan memiliki valuasi tinggi.
-                    </p>
-                    <div class="h-[1px] bg-gradient-to-r from-brandGold/40 to-transparent my-6"></div>
-                    <div class="text-xs font-serif italic text-zinc-400">
-                        "Luxury is the precision of execution aligned with standard system architecture."
-                    </div>
-                </div>
-                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div class="p-6 rounded-sm bg-brandBg border border-zinc-900">
-                        <div class="text-red-500 font-mono text-xs uppercase tracking-widest mb-2"><i class="fas fa-times-circle mr-1"></i> Jangan Tampil Sebagai</div>
-                        <div class="text-zinc-400 text-xs space-y-1.5 font-light">
-                            <div>• Konsultan F&B konvensional</div>
-                            <div>• Arsitek estetis biasa</div>
-                            <div>• Kontraktor interior retail biasa</div>
-                            <div>• Agency branding permukaan</div>
-                        </div>
-                    </div>
-                    <div class="p-6 rounded-sm bg-zinc-900/50 border border-brandGold/20 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-24 h-24 bg-brandGold/5 rounded-full blur-2xl"></div>
-                        <div class="text-brandGold font-mono text-xs uppercase tracking-widest mb-2"><i class="fas fa-check-circle mr-1"></i> Tetapi Tampil Sebagai</div>
-                        <div class="text-white font-medium text-xs tracking-wide">
-                            Indonesia's Premier Culinary Business Development Company
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pillars Ecosystem Matrix Grid -->
-            <div class="mt-16 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-9 gap-2 text-center text-[11px] uppercase tracking-wider font-semibold">
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Business Strategy</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Feasibility Study</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Architecture</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Interior Design</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Construction</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Branding</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">SOP Development</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Franchise Dev</div>
-                <div class="p-4 bg-brandCard border border-zinc-900 rounded-sm hover:border-brandGold/30 transition-colors">Expansion</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- TRUST SECTION -->
-    <section class="py-20 px-6 md:px-12 bg-brandBg relative z-20">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Why Chosen By Sovereign Fund & Institutional Investors</span>
-                <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 text-white">Mengapa Investor Memilih Kami</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                <div class="glass-panel p-8 rounded-sm transition-all duration-300">
-                    <div class="w-10 h-10 rounded-full bg-brandGold/10 flex items-center justify-center text-brandGold mb-6"><i class="fas fa-coins"></i></div>
-                    <h3 class="font-heading text-lg font-bold mb-2">Business Mindset</h3>
-                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Kami membangun profit berskala masif, bukan sekadar kompilasi fisik bangunan.</p>
-                </div>
-                <div class="glass-panel p-8 rounded-sm transition-all duration-300">
-                    <div class="w-10 h-10 rounded-full bg-brandGold/10 flex items-center justify-center text-brandGold mb-6"><i class="fas fa-cubes"></i></div>
-                    <h3 class="font-heading text-lg font-bold mb-2">End-to-End Solution</h3>
-                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Pendampingan hulu terintegrasi dari studi kelayakan, perancangan, hingga grand opening.</p>
-                </div>
-                <div class="glass-panel p-8 rounded-sm transition-all duration-300">
-                    <div class="w-10 h-10 rounded-full bg-brandGold/10 flex items-center justify-center text-brandGold mb-6"><i class="fas fa-user-tie"></i></div>
-                    <h3 class="font-heading text-lg font-bold mb-2">Experienced Team</h3>
-                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Sinergi arsitek senior, manajemen kontraktor, pakar SOP operasional, & ekspansi waralaba.</p>
-                </div>
-                <div class="glass-panel p-8 rounded-sm transition-all duration-300">
-                    <div class="w-10 h-10 rounded-full bg-brandGold/10 flex items-center justify-center text-brandGold mb-6"><i class="fas fa-network-wired"></i></div>
-                    <h3 class="font-heading text-lg font-bold mb-2">Scalable System</h3>
-                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Setiap parameter struktur operasional dirancang siap akselerasi ekspansi & IPO ready.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PORTFOLIO MASONRY GALLERY SECTION -->
-    <section id="portfolio" class="py-24 px-6 md:px-12 bg-black relative z-20">
-        <div class="max-w-7xl mx-auto">
-            <div class="flex flex-col md:flex-row md:justify-between md:items-end mb-16 gap-6">
-                <div>
-                    <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Corporate Portofolio Archive</span>
-                    <h2 class="font-heading text-3xl md:text-5xl font-bold mt-2 text-white">Selected Ventures & Mega Projects</h2>
-                </div>
-                <!-- Filters Category Tab -->
-                <div class="flex flex-wrap gap-2 text-xs font-mono uppercase">
-                    <span class="px-4 py-2 border border-brandGold bg-brandGold text-black rounded-sm cursor-pointer font-bold">All Commercial Assets</span>
-                </div>
-            </div>
-
-            <!-- Masonry Custom Flex Table Component Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Coffee Chain Segment</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">K Coffee Hub</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Multicity</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Semarang (2019), Yogyakarta (2020 & 2022), Pekalongan (2023)</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT</span><span class="text-white font-medium">Rp3,0 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">PROJECTED BEP</span><span class="text-brandGold font-bold">14 Bulan</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Boutique Cafe</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Duds Coffee (2025)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Semarang</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Premium architectural spatial concept. Net area 150 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT</span><span class="text-white font-medium">Rp0,8 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">PROJECTED BEP</span><span class="text-brandGold font-bold">8 Bulan</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Lifestyle Space</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Tenno Vibes Coffee (2025)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Semarang</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Integrated youth community architecture hub. Capacity 400 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT</span><span class="text-white font-medium">Rp1,0 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">PROJECTED BEP</span><span class="text-brandGold font-bold">14 Bulan</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Coffee Roastery Destination</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Ranting Coffee (2025)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Jepara</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Spacious garden industrial landscape layout. Net area 800 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT</span><span class="text-white font-medium">Rp0,4 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">PROJECTED BEP</span><span class="text-brandGold font-bold">18 Bulan</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item Mega Mega Project -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group md:col-span-2 lg:col-span-2">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-75 object-center" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Mega Tourism Destination Development</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-2xl font-bold text-white">Waterpark Ibu Kota Ngabul (2024)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Jepara</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Integrated hospitality, dynamic retail water park & lifestyle zoning system infrastructure. Area: 20.000 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT SECTION 1</span><span class="text-brandGold font-bold text-base">Rp83,7 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">STATUS</span><span class="text-white font-medium">Operational Phase</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Commercial Lifestyle Hub</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">COOLSPACE (2023)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Semarang</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Multi-tenant modern curated food mall ecosystem. Area: 4.000 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">TOTAL VALUE</span><span class="text-brandGold font-bold">Rp58,7 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">BEP STATUS</span><span class="text-white font-medium">Highly Profitable</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item Strategic IKN Development -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group md:col-span-2">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-75" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Eco Infrastructure Retail</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-2xl font-bold text-white">Mall Alam IKN (2026 Projections)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Balikpapan - Samboja Kaltim</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Strategic conceptualization of premium open air green culinary mall integrated inside Kutai Kartanegara buffer zone area. Master construction asset projection size: 90.000 sqm.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">EST. SECTION 1 VALUE</span><span class="text-brandGold font-bold text-base">Rp83,7 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">STAGE</span><span class="text-white font-medium">Planning & Feasibility</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item Mega Resorts -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Islamic Destination Architecture</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Bali Islamic Tourism (2020)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Jembrana, Bali</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Master development planning architecture of destination lifestyle village site setup.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT CAPITAL</span><span class="text-brandGold font-bold">Rp223,4 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">PHASE</span><span class="text-white font-medium">Strategic Proposal</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Franchise Asset Builder</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Coffee Bear (2025)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Expansion Blueprint</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">National expansion operational matrix setup optimization pipeline.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">EXPANSION PROJECTION</span><span class="text-brandGold font-bold">12 Outlets</span></div>
-                            <div><span class="text-zinc-500 block">INFRASTRUCTURE</span><span class="text-white font-medium">Scale Standardized</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Amusement Eco Resort</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Danuwo Waterpark (2018)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Boyolali</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Simo landscape tourism area mapping development execution planning framework.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">TOTAL VALUE</span><span class="text-brandGold font-bold">Rp22 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">TRACK RECORD</span><span class="text-white font-medium">Fully Built</span></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card Item -->
-                <div class="bg-brandCard border border-zinc-900 rounded-sm overflow-hidden group">
-                    <div class="relative h-64 bg-zinc-950 overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80" alt="Asset Portfolio Location">
-                        <div class="absolute top-4 right-4 bg-brandGold text-black font-mono text-[9px] font-extrabold uppercase px-2.5 py-1 tracking-wider">Mountain Resort Cafe</div>
-                    </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="font-heading text-xl font-bold text-white">Pondok Kopi (2017)</h3>
-                            <span class="text-xs text-zinc-500 font-mono"><i class="fas fa-map-marker-alt"></i> Bandungan</span>
-                        </div>
-                        <p class="text-xs text-zinc-400 font-light mb-4">Legendary nature-centric high altitude commercial culinary site architecture layout adaptation.</p>
-                        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-900/80 text-[11px] font-mono">
-                            <div><span class="text-zinc-500 block">INVESTMENT CAPITAL</span><span class="text-brandGold font-bold">Rp2 Miliar</span></div>
-                            <div><span class="text-zinc-500 block">STATUS</span><span class="text-white font-medium">Iconic Landmark</span></div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Injected Statement of Continuous Growth -->
-            <div class="mt-12 text-center p-8 bg-zinc-950 rounded-sm border border-zinc-900 max-w-3xl mx-auto">
-                <p class="text-zinc-400 font-light text-sm">
-                    <i class="fas fa-info-circle text-brandGold mr-2"></i> Dan masih banyak lagi brand, korporasi domestik, serta jaringan merk retail modern yang tidak kami cantumkan demi menjaga klausul Non-Disclosure Agreement (NDA) data room investor.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- BUSINESS BUILDER FRAMEWORK -->
-    <section id="framework" class="py-24 px-6 md:px-12 bg-brandBg relative z-20 border-t border-zinc-900">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">The Proprietary Execution Pathway</span>
-                <h2 class="font-heading text-3xl md:text-5xl font-bold mt-2 text-white">Business Builder Framework™</h2>
-                <p class="text-zinc-500 text-xs md:text-sm max-w-xl mx-auto mt-2 font-light">Sistematisasi visual hulu-ke-hilir penjamin valuasi investasi aset kuliner Anda.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 relative">
-                <!-- Step card -->
-                <div class="glass-panel p-6 rounded-sm relative">
-                    <div class="text-brandGold font-mono text-xs font-bold mb-4">01 / DISCOVER</div>
-                    <h3 class="font-heading text-base font-bold text-white mb-3">Market Intelligence</h3>
-                    <ul class="text-zinc-400 text-xs space-y-2 font-light">
-                        <li>• Deep Market Research</li>
-                        <li>• Granular Feasibility Study</li>
-                        <li>• Capital Risk ROI Analysis</li>
-                        <li>• Competitor Spatial Mapping</li>
-                    </ul>
-                </div>
-                <!-- Step card -->
-                <div class="glass-panel p-6 rounded-sm relative">
-                    <div class="text-brandGold font-mono text-xs font-bold mb-4">02 / DESIGN</div>
-                    <h3 class="font-heading text-base font-bold text-white mb-3">Spatial Branding</h3>
-                    <ul class="text-zinc-400 text-xs space-y-2 font-light">
-                        <li>• Global Brand Strategy</li>
-                        <li>• Avant-garde Architecture</li>
-                        <li>• Luxury Interior Aesthetics</li>
-                        <li>• Customer Experience Journey</li>
-                    </ul>
-                </div>
-                <!-- Step card -->
-                <div class="glass-panel p-6 rounded-sm relative">
-                    <div class="text-brandGold font-mono text-xs font-bold mb-4">03 / BUILD</div>
-                    <h3 class="font-heading text-base font-bold text-white mb-3">Engineering Reality</h3>
-                    <ul class="text-zinc-400 text-xs space-y-2 font-light">
-                        <li>• Precision Construction Management</li>
-                        <li>• Industrial Sourcing Procurement</li>
-                        <li>• Commercial Kitchen Planning</li>
-                        <li>• Strict Audited Project Control</li>
-                    </ul>
-                </div>
-                <!-- Step card -->
-                <div class="glass-panel p-6 rounded-sm relative">
-                    <div class="text-brandGold font-mono text-xs font-bold mb-4">04 / OPERATE</div>
-                    <h3 class="font-heading text-base font-bold text-white mb-3">Systemization</h3>
-                    <ul class="text-zinc-400 text-xs space-y-2 font-light">
-                        <li>• Bulletproof SOP Formulation</li>
-                        <li>• Professional Headhunting Recruitment</li>
-                        <li>• Culinary Rigorous Training</li>
-                        <li>• Cost Control Architecture</li>
-                    </ul>
-                </div>
-                <!-- Step card -->
-                <div class="glass-panel p-6 rounded-sm relative">
-                    <div class="text-brandGold font-mono text-xs font-bold mb-4">05 / SCALE</div>
-                    <h3 class="font-heading text-base font-bold text-white mb-3">Capital Expansion</h3>
-                    <ul class="text-zinc-400 text-xs space-y-2 font-light">
-                        <li>• Robust Franchise Architecture</li>
-                        <li>• Intellectual Property Licensing</li>
-                        <li>• Multi-city Expansion Map</li>
-                        <li>• Investor Grade Valuation Ready</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOUNDER PRACTITIONER SECTION -->
-    <section id="founder" class="py-24 px-6 md:px-12 bg-black relative z-20">
-        <div class="max-w-6xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-5 relative">
-                    <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-brandGold/40"></div>
-                    <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-brandGold/40"></div>
-                    <!-- Founder Image Emulation box with placeholder layout style -->
-                    <div class="bg-zinc-900 border border-zinc-800 rounded-sm overflow-hidden h-96 w-full relative flex items-center justify-center">
-                        <i class="fas fa-user-tie text-zinc-800 text-9xl absolute z-0"></i>
-                        <div class="absolute bottom-0 inset-x-0 p-6 bg-gradient-to-t from-black to-transparent text-center z-10">
-                            <h4 class="font-heading text-xl font-bold text-white tracking-wide">Aditya RA</h4>
-                            <p class="text-brandGold text-xs uppercase tracking-widest mt-1">Founder & Chief Advisor</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:col-span-7">
-                    <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Practitioner Leadership</span>
-                    <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 mb-6 text-white">Dibangun Oleh Praktisi, Bukan Teori</h2>
-                    <p class="text-zinc-300 text-sm font-light leading-relaxed mb-6">
-                        Berpengalaman panjang sejak 2014 mengarsiteki model bisnis terintegrasi yang menggabungkan aspek finansial korporat, manajemen ketat konstruksi sipil, dan blueprint standardisasi operational kitchen.
-                    </p>
-                    <div class="grid grid-cols-2 gap-3 text-xs uppercase tracking-wider font-semibold text-zinc-400 mb-8">
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Food & Beverage Development</div>
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Construction Management</div>
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Commercial Architecture</div>
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Business Feasibility</div>
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Corporate Branding</div>
-                        <div><i class="fas fa-check text-brandGold text-[10px] mr-2"></i> Tourism Development</div>
-                    </div>
-                    <p class="text-zinc-500 text-xs font-light italic border-l-2 border-brandGold/40 pl-4">
-                        "Telah terlibat aktif secara taktis dalam berbagai rancangan proyek pengembangan bisnis kawasan wisata komersial, modern hotel dining room, flagship coffee shop, hingga restrukturisasi ritel kuliner ekspansi nasional di Indonesia."
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ROI CALCULATOR ENGINE SECTION (COMPLETELY CUSTOMIZED WITH SMART INDUSTRY LOGIC) -->
-    <section id="calculator" class="py-24 px-6 md:px-12 bg-brandBg relative z-20 border-t border-zinc-900">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">F&B Venture Advisory Simulated Algorithm</span>
-                <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 text-white">F&B Real ROI Calculator Engine</h2>
-                <p class="text-zinc-400 text-xs max-w-xl mx-auto mt-2 font-light">
-                    Kustomisasi simulasi algoritma penaksir margin bersih industri F&B. Parameter mengunci titik balik modal secara otomatis di rentang <strong>Tahun 1 & Tahun 2</strong> dengan menyesuaikan kapasitas spasial ruang dan kelas harga jual target pasar.
-                </p>
-            </div>
-
-            <div class="glass-panel p-8 rounded-sm">
-                <form id="roiForm" onsubmit="calculateFBRoi(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <div>
-                        <label class="block text-zinc-400 text-xs uppercase tracking-widest mb-2 font-semibold">Proyeksi Modal Investasi (IDR)</label>
-                        <input type="number" id="calcCapital" placeholder="Contoh: 1000000000" required
-                               class="w-full bg-black/60 border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold transition-colors font-mono">
-                    </div>
-                    <div>
-                        <label class="block text-zinc-400 text-xs uppercase tracking-widest mb-2 font-semibold">Wilayah Dominasi Kota</label>
-                        <select id="calcCity" class="w-full bg-black/60 border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold transition-colors">
-                            <option value="Tier1">Tier 1 (Jakarta, Surabaya, Balikpapan)</option>
-                            <option value="Tier2">Tier 2 (Semarang, Yogyakarta, Jepara)</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-zinc-400 text-xs uppercase tracking-widest mb-2 font-semibold">Sektor Model Bisnis</label>
-                        <select id="calcType" class="w-full bg-black/60 border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold transition-colors">
-                            <option value="Coffee Shop">Premium Coffee Shop Chain</option>
-                            <option value="Restaurant">Fine Dining / Fine Resto</option>
-                            <option value="Resort/Tourism">Resort / Tourism Destination Space</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-zinc-400 text-xs uppercase tracking-widest mb-2 font-semibold">Rencana Luas Bangunan (Sqm)</label>
-                        <input type="number" id="calcArea" placeholder="Contoh: 400" required
-                               class="w-full bg-black/60 border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold transition-colors font-mono">
-                    </div>
-                    <div class="sm:col-span-2">
-                        <label class="block text-zinc-400 text-xs uppercase tracking-widest mb-2 font-semibold">Target Market Strategy & Harga Jual</label>
-                        <select id="calcMarket" class="w-full bg-black/60 border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold transition-colors">
-                            <option value="Premium">Premium Tier (High Ticket Price / High Margin Net)</option>
-                            <option value="Mass">Mass Market (High Volume / Low Price Point)</option>
-                        </select>
-                    </div>
-                    <div class="sm:col-span-2 mt-2">
-                        <button type="submit" class="w-full bg-transparent border border-brandGold text-brandGold hover:bg-brandGold hover:text-black font-semibold text-xs uppercase tracking-widest py-4 transition-all duration-300">
-                            Simulasikan Prediksi Keuangan Aset
-                        </button>
-                    </div>
-                </form>
-
-                <!-- Hidden Calculated Output Container Grid -->
-                <div id="calcResult" class="hidden mt-10 pt-10 border-t border-zinc-900 transition-all duration-500 opacity-0 transform translate-y-4">
-                    <h4 class="font-heading text-lg font-bold text-center text-brandGold mb-6 uppercase tracking-wider">Hasil Proyeksi Keuangan Sementara</h4>
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center font-mono mb-8">
-                        <div class="p-4 bg-black/50 border border-zinc-950 rounded-sm">
-                            <div class="text-[10px] text-zinc-500 uppercase tracking-widest">Est. Gross Revenue</div>
-                            <div id="resRevenue" class="text-sm text-white font-bold mt-1">-</div>
-                        </div>
-                        <div class="p-4 bg-black/50 border border-zinc-950 rounded-sm">
-                            <div class="text-[10px] text-zinc-500 uppercase tracking-widest">Net Profit Margin</div>
-                            <div id="resMargin" class="text-sm text-brandGold font-bold mt-1">-</div>
-                        </div>
-                        <div class="p-4 bg-black/50 border border-zinc-950 rounded-sm">
-                            <div class="text-[10px] text-zinc-500 uppercase tracking-widest">Rata-Rata BEP Lock</div>
-                            <div id="resBEP" class="text-sm text-emerald-400 font-bold mt-1">-</div>
-                        </div>
-                        <div class="p-4 bg-black/50 border border-zinc-950 rounded-sm">
-                            <div class="text-[10px] text-zinc-500 uppercase tracking-widest">Annual Return Rate</div>
-                            <div id="resROI" class="text-sm text-white font-bold mt-1">-</div>
-                        </div>
-                    </div>
-                    <div class="text-center p-4 bg-zinc-900/40 border border-zinc-800 rounded-sm max-w-xl mx-auto mb-6">
-                        <span class="text-[10px] block text-zinc-500 uppercase tracking-widest">Recommended Framework Package</span>
-                        <span id="resPackage" class="text-xs text-brandAccent font-bold mt-1 block">-</span>
-                    </div>
-                    <div class="text-center">
-                        <button onclick="forwardCalculatorToWhatsApp()" class="inline-block bg-brandGold text-black font-semibold text-xs uppercase tracking-widest px-8 py-3.5 rounded-sm hover:bg-brandAccent transition-colors">
-                            Diskusikan Hasil Dengan Advisor
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <script>
-        function calculateFBRoi(event) {
-            event.preventDefault();
-
-            const modalInput = parseFloat(document.getElementById('calcCapital').value);
-            const kota = document.getElementById('calcCity').value;
-            const jenisUsaha = document.getElementById('calcType').value;
-            const luasBangunan = parseFloat(document.getElementById('calcArea').value) || 100;
-            const targetMarket = document.getElementById('calcMarket').value;
-
-            if (!modalInput || modalInput <= 0) {
-                alert("Silakan masukkan total investasi modal.");
-                return;
-            }
-
-            // Margin & pricing dynamic rules
-            let pricingMultiplier = 1.0;
-            let baseMargin = 0.22;
-
-            if (targetMarket === 'Premium') {
-                pricingMultiplier = 1.45;
-                baseMargin = 0.28;
-            } else if (targetMarket === 'Mass') {
-                pricingMultiplier = 0.85;
-                baseMargin = 0.18;
-            }
-
-            // Revenue calculation based on spaces capacities
-            const seatCapacity = Math.floor(luasBangunan * 0.6); 
-            let averageSpendingPerPax = 45000;
-
-            if (targetMarket === 'Premium') averageSpendingPerPax = 125000;
-            if (targetMarket === 'Mass') averageSpendingPerPax = 25000;
-
-            const dailySeatTurnOver = targetMarket === 'Premium' ? 2.2 : 3.5; 
-            let monthlyRevenueEst = seatCapacity * dailySeatTurnOver * averageSpendingPerPax * 30;
-
-            // Normalize rules matching capital brackets
-            const revenueToCapitalRatio = monthlyRevenueEst / modalInput;
-            if (revenueToCapitalRatio > 0.25) {
-                monthlyRevenueEst = modalInput * 0.22;
-            } else if (revenueToCapitalRatio < 0.06) {
-                monthlyRevenueEst = modalInput * 0.08;
-            }
-
-            // BEP logic dynamic lock (Year 1 & Year 2 automatic distribution mapping)
-            let bepMonths = 14;
-
-            if (targetMarket === 'Premium') {
-                bepMonths = luasBangunan > 300 ? 18 : 14; 
-            } else {
-                bepMonths = luasBangunan < 150 ? 12 : 16; 
-            }
-
-            if (modalInput >= 5000000000) {
-                bepMonths = Math.max(16, Math.min(24, bepMonths + 4)); // Shifted smoothly into Year 2 bounds
-            } else if (modalInput <= 500000000) {
-                bepMonths = Math.max(10, Math.min(14, bepMonths - 2)); // Year 1 lock bounds
-            }
-
-            let bepTargetText = "";
-            if (bepMonths <= 12) {
-                bepTargetText = `${bepMonths} Bln (Th ke-1)`;
-            } else if (bepMonths > 12 && bepMonths <= 18) {
-                bepTargetText = `${bepMonths} Bln (Th ke-1 Med)`;
-            } else {
-                bepTargetText = `${bepMonths} Bln (Th ke-2)`;
-            }
-
-            let finalProfitMarginPercentage = baseMargin;
-            if (jenisUsaha === 'Coffee Shop') finalProfitMarginPercentage += 0.03;
-            if (jenisUsaha === 'Resort/Tourism') finalProfitMarginPercentage += 0.05;
-
-            const monthlyNetProfitEst = monthlyRevenueEst * finalProfitMarginPercentage;
-            const annualNetProfitEst = monthlyNetProfitEst * 12;
-            const roiPercentageEst = (annualNetProfitEst / modalInput) * 100;
-
-            let recommendedPackage = "Turnkey F&B Builder Proposal";
-            if (modalInput < 500000000) recommendedPackage = "Business Development + Architecture Pack";
-            else if (modalInput >= 500000000 && modalInput < 2000000000) recommendedPackage = "Corporate Branding & Construction Management Pack";
-
-            // Render view displays
-            document.getElementById('resRevenue').innerText = `Rp ${Math.round(monthlyRevenueEst).toLocaleString('id-ID')}`;
-            document.getElementById('resMargin').innerText = `${(finalProfitMarginPercentage * 100).toFixed(0)}% Net`;
-            document.getElementById('resBEP').innerText = bepTargetText;
-            document.getElementById('resROI').innerText = `${roiPercentageEst.toFixed(1)}% / Th`;
-            document.getElementById('resPackage').innerText = recommendedPackage;
-
-            const resultBox = document.getElementById('calcResult');
-            resultBox.classList.remove('hidden');
-            setTimeout(() => {
-                resultBox.classList.add('opacity-100', 'translate-y-0');
-            }, 50);
-        }
-
-        function forwardCalculatorToWhatsApp() {
-            const capitalValue = document.getElementById('calcCapital').value;
-            const sectorType = document.getElementById('calcType').value;
-            const areaSquare = document.getElementById('calcArea').value;
-            const targetMarket = document.getElementById('calcMarket').value;
-            
-            const txtRevenue = document.getElementById('resRevenue').innerText;
-            const txtMargin = document.getElementById('resMargin').innerText;
-            const txtBEP = document.getElementById('resBEP').innerText;
-
-            const messageText = `Halo F&B Business Builder, saya telah mensimulasikan rencana bisnis dengan rincian berikut:
-
-• Capital Investasi: IDR ${parseInt(capitalValue).toLocaleString('id-ID')}
-• Sektor Bisnis: ${sectorType}
-• Luas Spasial: ${areaSquare} sqm
-• Target Strategy: ${targetMarket}
-
-• Hasil Proyeksi: ${txtRevenue} /bln | Margin: ${txtMargin} | BEP Target Lock: ${txtBEP}.
-
-Saya ingin berkonsultasi lebih mendalam mengenai detail data room ekosistem ini.`;
-            
-            window.open(`https://wa.me/6282147777570?text=${encodeURIComponent(messageText)}`, '_blank');
-        }
-    </script>
-
-    <!-- SERVICES FEE SEGMENT SECTION -->
-    <section id="services" class="py-24 px-6 md:px-12 bg-black relative z-20">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Investment Fee Bracket Standard</span>
-                <h2 class="font-heading text-3xl md:text-5xl font-bold mt-2 text-white">Strategic Sourcing Services</h2>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-zinc-900 p-8 rounded-sm hover:border-brandGold/40 transition-all duration-300">
-                    <h3 class="font-heading text-lg font-bold text-white mb-2">Feasibility Study</h3>
-                    <p class="text-zinc-500 text-xs font-light mb-6">Uji kelayakan finansial lokasi, perizinan zonasi, dan pemetaan demografis risiko.</p>
-                    <div class="font-mono text-xs text-zinc-400">Mulai Dari</div>
-                    <div class="font-heading text-xl font-bold text-brandGold mt-0.5">Rp15 Juta</div>
-                </div>
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-zinc-900 p-8 rounded-sm hover:border-brandGold/40 transition-all duration-300">
-                    <h3 class="font-heading text-lg font-bold text-white mb-2">Business Development</h3>
-                    <p class="text-zinc-500 text-xs font-light mb-6">Penyusunan blueprint finansial modal, menu engineering, supply-chain positioning.</p>
-                    <div class="font-mono text-xs text-zinc-400">Mulai Dari</div>
-                    <div class="font-heading text-xl font-bold text-brandGold mt-0.5">Rp25 Juta</div>
-                </div>
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-zinc-900 p-8 rounded-sm hover:border-brandGold/40 transition-all duration-300">
-                    <h3 class="font-heading text-lg font-bold text-white mb-2">Architecture & Interior</h3>
-                    <p class="text-zinc-500 text-xs font-light mb-6">Perancangan gambar kerja sipil, 3D render premium, layout alur kitchen standard HACCP.</p>
-                    <div class="font-mono text-xs text-zinc-400">Mulai Dari</div>
-                    <div class="font-heading text-xl font-bold text-brandGold mt-0.5">Rp50 Juta</div>
-                </div>
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-zinc-900 p-8 rounded-sm hover:border-brandGold/40 transition-all duration-300">
-                    <h3 class="font-heading text-lg font-bold text-white mb-2">Construction Management</h3>
-                    <p class="text-zinc-500 text-xs font-light mb-6">Pengawasan build-out berkala lapangan, kontrol kualitas sipil, timeline audit.</p>
-                    <div class="font-mono text-xs text-zinc-400">Mulai Dari</div>
-                    <div class="font-heading text-xl font-bold text-brandGold mt-0.5">Rp100 Juta</div>
-                </div>
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-zinc-900 p-8 rounded-sm hover:border-brandGold/40 transition-all duration-300">
-                    <h3 class="font-heading text-lg font-bold text-white mb-2">Franchise Development</h3>
-                    <p class="text-zinc-500 text-xs font-light mb-6">Formulasi legalitas waralaba, dokumen manual SOP operasional ekspansi masif nasional.</p>
-                    <div class="font-mono text-xs text-zinc-400">Mulai Dari</div>
-                    <div class="font-heading text-xl font-bold text-brandGold mt-0.5">Rp100 Juta</div>
-                </div>
-                <!-- Service Box -->
-                <div class="bg-brandCard border border-brandGold/20 p-8 rounded-sm bg-gradient-to-br from-zinc-950 to-brandCard relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-16 h-16 bg-brandGold/5 rounded-full blur-xl"></div>
-                    <h3 class="font-heading text-lg font-bold text-brandGold mb-2">Turnkey F&B Builder</h3>
-                    <p class="text-zinc-400 text-xs font-light mb-6">Solusi total hulu-ke-hilir terima kunci secara terpadu dari nol hingga pembukaan gerai.</p>
-                    <div class="font-mono text-xs text-brandGold">Exclusive Alignment</div>
-                    <div class="font-heading text-xl font-bold text-white mt-0.5">Custom Proposal</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- LEAD MAGNET BLUEPRINT DOWNLOAD SECTION -->
-    <section id="lead-magnet" class="py-24 px-6 md:px-12 bg-zinc-950 relative z-20 border-t border-zinc-900">
-        <div class="max-w-md mx-auto">
-            <div class="text-center mb-8">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Elite Knowledge Asset Access</span>
-                <h2 class="font-heading text-2xl md:text-3xl font-bold mt-1 text-white">Unduh Blueprint Membangun Bisnis Kuliner</h2>
-                <p class="text-zinc-500 text-xs mt-2 font-light">Masukkan parameter legal kontak Anda untuk mendownload PDF otomatis sistem tata kerja data room kami.</p>
-            </div>
-            
-            <form onsubmit="handleLeadSubmit(event)" class="space-y-4">
-                <input type="text" id="leadName" placeholder="Nama Lengkap Investor" required class="w-full bg-brandBg border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold">
-                <input type="tel" id="leadPhone" placeholder="Nomor WhatsApp Aktif" required class="w-full bg-brandBg border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold">
-                <input type="email" id="leadEmail" placeholder="Alamat Corporate Email" required class="w-full bg-brandBg border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold">
-                <input type="text" id="leadCity" placeholder="Kota Domisili" required class="w-full bg-brandBg border border-zinc-800 rounded-sm px-4 py-3 text-white text-sm focus:outline-none focus:border-brandGold">
-                
-                <button type="submit" class="w-full bg-brandGold text-black font-semibold text-xs uppercase tracking-widest py-3.5 hover:bg-brandAccent transition-colors">
-                    Dapatkan Akses PDF Otomatis
-                </button>
-            </form>
-        </div>
-    </section>
-
-    <script>
-        function handleLeadSubmit(event) {
-            event.preventDefault();
-            alert("Terima kasih. Autentikasi terverifikasi. Unduhan dokumen Blueprint PDF Anda dimulai otomatis dan data dikirim ke sistem CRM Advisor.");
-            window.open("https://wa.me/6282147777570?text=Halo%20F%26B%20Business%20Builder%2C%20saya%20sudah%20mengisi%20form%20blueprint%20dan%20ingin%20mendapatkan%20akses%20data%20room%20lengkap.", "_blank");
-        }
-    </script>
-
-    <!-- EMBEDDED CORPORATE CINEMATIC COMPONENT -->
-    <section class="py-24 px-6 md:px-12 bg-brandBg relative z-20 border-t border-zinc-900 text-center">
-        <div class="max-w-5xl mx-auto">
-            <span class="text-xs font-mono uppercase tracking-widest text-brandGold">The Architectural Audovisual Experience</span>
-            <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 mb-8 text-white">2-Minute Ecosystem Showcase Video</h2>
-            <div class="w-full aspect-video bg-zinc-950 border border-zinc-900 rounded-sm flex flex-col justify-center items-center group relative overflow-hidden">
-                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" class="absolute inset-0 w-full h-full object-cover opacity-25 mix-blend-luminosity group-hover:scale-105 transition-transform duration-700" alt="Corporate Architecture">
-                <div class="relative z-10">
-                    <div class="w-16 h-16 rounded-full bg-brandGold/10 border border-brandGold text-brandGold flex items-center justify-center mb-4 text-xl group-hover:scale-110 transition-transform cursor-pointer">
-                        <i class="fas fa-play ml-1"></i>
-                    </div>
-                    <span class="text-xs uppercase tracking-widest font-mono text-zinc-400">Menampilkan Desain • Konstruksi • Operasional • Rapat Investor</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ SECTION (20 ACCORDIONS) -->
-    <section class="py-24 px-6 md:px-12 bg-black relative z-20 border-t border-zinc-900">
-        <div class="max-w-3xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs font-mono uppercase tracking-widest text-brandGold">Strategic Intelligence Room FAQ</span>
-                <h2 class="font-heading text-3xl md:text-4xl font-bold mt-2 text-white">Frequently Asked Questions</h2>
-            </div>
-
-            <!-- FAQ Accordion Parent Block -->
-            <div class="space-y-4">
-                
-                <!-- Item 1 -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>1. Apakah Food & Beverage Business Builder™ merupakan konsultan interior biasa?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Bukan. Kami adalah Premier Culinary Business Development Company terintegrasi yang menyatukan kelayakan bisnis, feasibility study komprehensif, arsitektur tata ruang, pengawasan manajemen konstruksi, formulasi SOP dapur dapur komersial, hingga pemetaan ekspansi modal investor.
-                    </div>
-                </div>
-
-                <!-- Item 2 -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>2. Mengapa algoritma kalkulator ROI Anda membatasi BEP di rentang tahun ke-1 dan ke-2?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Karena dalam standar tata kelola investasi retail kuliner yang sehat, titik balik modal logis berada pada rentang 12 hingga 24 bulan. Algoritma kami secara otomatis menyesuaikan kapasitas ruang dan skema harga jual untuk mencegah bias perhitungan finansial yang terlampau agresif.
-                    </div>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>3. Proyek berskala apa saja yang dapat ditangani oleh tim Aditya RA?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Kami mengarsiteki dan mengeksekusi proyek berskala butik premium dengan modal ratusan juta hingga pembangunan mega proyek kawasan destinasi wisata terpadu yang memakan modal ratusan miliar rupiah.
-                    </div>
-                </div>
-
-                <!-- Item 4 -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>4. Apa yang dimaksud dengan standardisasi alur dapur HACCP?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Hazard Analysis Critical Control Point adalah standardisasi tata letak spasial dapur komersial internasional untuk memastikan efisiensi tinggi, higienitas bahan makanan, kecepatan sirkulasi kerja staf, serta meminimalisir waste biaya operasional.
-                    </div>
-                </div>
-
-                <!-- Item 5 -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>5. Apakah paket Turnkey F&B Builder sudah mencakup rekrutmen karyawan?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Ya. Layanan Turnkey kami bersifat hulu ke hilir mencakup proses headhunting pencarian kepala koki, barista senior, store manager, hingga proses sertifikasi training operasional pra-pembukaan.
-                    </div>
-                </div>
-
-                <!-- Item 6-20 Batch Emulation through compressed systematic premium responses -->
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>6. Bagaimana sistem penanganan Non-Disclosure Agreement (NDA) proyek investor?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Setiap pembukaan data room finansial makro dilindungi kontrak hukum ketat untuk melindungi orisinalitas ide bisnis dan kerahasiaan kepemilikan saham pemodal.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>7. Apakah kami bisa menyewa jasa arsitekturnya saja tanpa konstruksi?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Bisa. Kami menyediakan opsi bracket fee modular terpisah mulai dari Rp50 Juta khusus perancangan spasial arsitektural blueprint.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>8. Berapa lama rata-rata durasi pembangunan gerai fisik restoran?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Bergantung luas spasial. Untuk gerai tipe coffee shop retail standar memakan waktu 2 hingga 4 bulan pengerjaan sipil terpantau.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>9. Bisakah membantu restrukturisasi bisnis kuliner yang sedang merugi?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Bisa. Melalui skema audit kelayakan komprehensif, kami memetakan kebocoran operasional COGS bahan baku atau mengoreksi positioning strategi harga jual gerai Anda.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>10. Di kota mana saja kantor operasional F&B Business Builder?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Jaringan operasional representatif kami menjangkau area strategis Balikpapan, Jakarta, Semarang, hingga Yogyakarta.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>11. Apakah Anda melayani pengerjaan proyek di wilayah luar pulau Jawa?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Ya. Rekam jejak kami mencakup pengerjaan strategic proposal makro untuk wilayah Kalimantan Selatan, Bali, hingga kawasan penyangga Ibu Kota Negara (IKN).
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>12. Bagaimana cara mendaftarkan konsultasi awal secara resmi?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Anda dapat menekan tombol CTA konsultasi strategi langsung untuk tersambung secara otomatis dengan official WhatsApp CRM Advisor kami.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>13. Apa keunggulan rancangan arsitektur berkonsep Japandi Modern?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Menggabungkan ketenangan minimalis Jepang dan fungsionalitas modern untuk meningkatkan keintiman ruang konsumen serta optimalisasi rotasi duduk per pax.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>14. Apakah biaya Feasibility Study bisa dikurangi jika digabung paket Turnkey?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Ya, dalam skema kontrak negosiasi korporat tertentu, komponen biaya studi kelayakan awal dapat dilebur sebagai kredit pengurang DP nilai total build-out.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>15. Bagaimana skema lisensi waralaba dikembangkan?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Kami merancang dokumen hukum legal waralaba, manual kerja supply chain pusat, audit royalti fee, untuk mengunci standardisasi mutu pelayanan di semua cabang.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>16. Apakah menu engineering mencakup perhitungan Food Cost?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Benar. Kami merinci resep masakan hingga satuan gram terkecil untuk mengamankan margin kotor ideal di kisaran 60% hingga 70% dari harga jual retail produk.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>17. Berapa lama durasi penyusunan dokumen SOP lengkap?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Rata-rata proses penyelarasan alur kerja tim depan dapur dan pelaporan kasir back-office membutuhkan waktu 30 hingga 45 hari kalender kerja.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>18. Mengapa standardisasi vendor procurement itu sangat krusial?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Untuk menjamin kestabilan pasokan bahan makanan utama, mencegah monopoli harga sepihak di lapangan, serta menjaga kesinambungan rasa di multi cabang.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>19. Apakah kami mendapatkan file mentah desain CAD dan 3D?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Ya, seluruh penyerahan dokumen hasil kerja akhir arsitektur menyertakan hak kepemilikan file master gambar sipil teknis untuk kebutuhan maintenance bangunan kelak.
-                    </div>
-                </div>
-
-                <div class="border-b border-zinc-900 pb-4">
-                    <button class="w-full flex justify-between items-center text-left text-white text-sm font-medium font-heading tracking-wide py-2 focus:outline-none" onclick="toggleFaq(this)">
-                        <span>20. Bagaimana cara tim Anda memantau deviasi progress proyek fisik konstruksi?</span>
-                        <i class="fas fa-chevron-down text-brandGold text-xs transition-transform duration-300"></i>
-                    </button>
-                    <div class="max-h-0 overflow-hidden transition-all duration-300 text-xs text-zinc-400 mt-2 font-light leading-relaxed">
-                        Melalui penerapan lembar kontrol progress mingguan Kurva-S yang ketat guna membandingkan realisasi target aktual volume sipil dengan anggaran rencana keuangan.
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <script>
-        function toggleFaq(button) {
-            const icon = button.querySelector('i');
-            const content = button.nextElementSibling;
-            
-            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
-                content.style.maxHeight = '0px';
-                icon.style.transform = 'rotate(0deg)';
-            } else {
-                content.style.maxHeight = content.scrollHeight + 'px';
-                icon.style.transform = 'rotate(180deg)';
-            }
-        }
-    </script>
-
-    <!-- FINAL TRANSVERSAL CALL TO ACTION -->
-    <section class="py-28 px-6 md:px-12 bg-zinc-950 text-center relative z-20 overflow-hidden border-t border-zinc-900">
-        <div class="absolute inset-0 bg-gradient-to-tr from-brandGold/5 via-transparent to-transparent pointer-events-none"></div>
-        <div class="relative z-10 max-w-4xl mx-auto">
-            <h2 class="font-heading text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight text-white mb-4">
-                Bangun Aset Kuliner yang<br>Menghasilkan <span class="text-brandGold italic">Bertahun-Tahun</span>
-            </h2>
-            <p class="text-zinc-400 font-mono text-xs uppercase tracking-widest mb-4 font-bold text-brandAccent">
-                Kami tidak menjual desain. Kami membangun sistem bisnis yang menghasilkan.
-            </p>
-            <p class="text-zinc-500 text-xs max-w-xl mx-auto font-light leading-relaxed mb-10">
-                Pintu masuk ruang komparasi data room eksklusif investor kami terbuka untuk menguji kelayakan visi mega proyek retail atau hospitality komersial Anda.
-            </p>
-            
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 max-w-md mx-auto">
-                <a href="https://wa.me/6282147777570?text=Halo%20F%26B%20Business%20Builder%2C%20saya%20tertarik%20membangun%20bisnis%20kuliner%20dan%20ingin%20konsultasi%20strategi." 
-                   target="_blank" rel="noopener"
-                   class="w-full sm:w-auto bg-brandGold text-black font-semibold text-xs uppercase tracking-widest px-8 py-4 rounded-sm hover:bg-brandAccent transition-colors">
-                    Jadwalkan Konsultasi Strategi
-                </a>
-                <a href="https://wa.me/6282147777570?text=Halo%20F%26B%20Business%20Builder%2C%20saya%20tertarik%20membangun%20bisnis%20kuliner%20dan%20ingin%20konsultasi%20strategi." 
-                   target="_blank" rel="noopener"
-                   class="w-full sm:w-auto border border-zinc-800 bg-black text-white text-xs uppercase tracking-widest px-8 py-4 rounded-sm hover:bg-zinc-900 transition-colors flex items-center justify-center gap-2">
-                    <i class="fab fa-whatsapp text-emerald-400"></i> WhatsApp Advisor
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- PREMIUM CORPORATE FOOTER BLOCK -->
-    <footer class="bg-brandBg border-t border-zinc-900 px-6 py-16 md:px-12 relative z-20 text-xs text-zinc-500 font-light">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-            <div class="md:col-span-2">
-                <h3 class="font-heading text-base font-bold text-white tracking-wider uppercase mb-3">FOOD & BEVERAGE BUSINESS BUILDER™</h3>
-                <p class="text-zinc-400 max-w-sm leading-relaxed mb-4">Indonesia's Premier Culinary Business Development & Spatial Infrastructure Alignment Ecosystem.</p>
-                <div class="text-[10px] uppercase font-mono tracking-widest text-zinc-600">Established Pipeline Since 2014</div>
-            </div>
-            <div>
-                <h4 class="font-mono text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-4">REPRESENTATIVE OFFICES</h4>
-                <div class="space-y-2 text-zinc-400">
-                    <div>• Balikpapan Hub</div>
-                    <div>• Jakarta Corporate Office</div>
-                    <div>• Semarang Spatial Lab</div>
-                    <div>• Yogyakarta Advisory Branch</div>
-                </div>
-            </div>
-            <div>
-                <h4 class="font-mono text-[10px] uppercase tracking-widest text-zinc-400 font-bold mb-4">SECURE COMMUNICATIONS</h4>
-                <div class="space-y-2 text-zinc-400 font-mono">
-                    <div><i class="fas fa-phone-alt text-brandGold mr-2"></i> 082147777570</div>
-                    <div><i class="fas fa-envelope text-brandGold mr-2"></i> kastemarchitecture@gmail.com</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="max-w-7xl mx-auto pt-8 border-t border-zinc-950 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] uppercase font-mono text-zinc-600">
-            <div>&copy; 2026 Food & Beverage Business Builder™. All Absolute Sovereign Rights Reserved.</div>
-            <div class="flex gap-4">
-                <a href="#" class="hover:text-brandGold">Privacy Provision</a>
-                <a href="#" class="hover:text-brandGold">NDA Terms of Room</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- INTERACTIVE SMART EXIT INTENT POPUP COMPONENT -->
-    <div id="exitPopup" class="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4 hidden opacity-0 transition-opacity duration-300 backdrop-blur-md">
-        <div class="bg-brandCard border border-brandGold/30 max-w-md w-full p-8 rounded-sm relative text-center">
-            <button onclick="closeExitPopup()" class="absolute top-4 right-4 text-zinc-500 hover:text-white text-sm"><i class="fas fa-times"></i></button>
-            <span class="text-brandGold font-mono text-[10px] uppercase tracking-widest block mb-1">Exclusive Investor Opportunity</span>
-            <h3 class="font-heading text-xl font-bold text-white mb-2">Sebelum Anda Meninggalkan Halaman</h3>
-            <p class="text-zinc-400 text-xs font-light leading-relaxed mb-6">Jangan lewatkan blueprint tata kelola operasional rahasia penjamin profit margin industri kuliner bernilai miliaran rupiah.</p>
-            <a href="#lead-magnet" onclick="closeExitPopup()" class="inline-block bg-brandGold text-black font-semibold text-xs uppercase tracking-widest px-6 py-3 rounded-sm hover:bg-brandAccent transition-colors w-full">
-                Ambil Blueprint Sekarang
-            </a>
-        </div>
+      </div>
+      <div class="fbot">
+        <span>© <span id="yr">2026</span> F&amp;B Business Builder™ — PT. Kastem Pilar Perkasa.</span>
+        <span>Strategy · Feasibility · Architecture · Build · Operate · Scale</span>
+      </div>
     </div>
-<!-- ========================================= -->
-<!-- PREMIUM BUSINESS ECOSYSTEM -->
-<!-- ========================================= -->
-
-<section id="business-ecosystem" class="py-24 bg-white">
-
-<div class="max-w-7xl mx-auto px-6">
-
-<div class="text-center mb-16">
-
-<span class="text-orange-500 uppercase tracking-[4px] font-semibold">
-Premium Business Ecosystem
-</span>
-
-<h2 class="text-5xl font-bold mt-4 text-gray-900">
-Expand Your Business Beyond
-<span class="text-orange-500">Food & Beverage</span>
-</h2>
-
-<p class="mt-6 text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
-One trusted partner from business strategy to architecture, construction,
-interior, furniture and investor documentation.
-</p>
-
-</div>
-
-<div class="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">🏗️</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Architecture & Build
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Design and build restaurants, cafés, hotels, villas and commercial spaces with investor-focused planning.
-</p>
-
-<a href="https://a-architecture-build.vercel.app/" target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-Explore Service →
-</a>
-
-</div>
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">🛋️</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Interior Design
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Create memorable hospitality experiences with premium interior concepts that increase customer engagement.
-</p>
-
-<a href="https://a-architecture-build.vercel.app/" target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-Learn More →
-</a>
-
-</div>
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">👨‍🍳</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Kitchen Design
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Professional commercial kitchen layouts focused on productivity, hygiene and operational efficiency.
-</p>
-
-<a href="https://a-architecture-build.vercel.app/" target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-View Service →
-</a>
-
-</div>
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">🪑</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Custom Furniture
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Premium custom furniture for restaurants, cafés, hotels, villas and commercial hospitality projects.
-</p>
-
-<a href="https://a-architecture-build.vercel.app/" target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-Discover →
-</a>
-
-</div>
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">📊</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Investor Memorandum
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Professional investor presentation including valuation, ROI analysis, financial projection and fundraising strategy.
-</p>
-
-<a href="https://wa.me/6282147777570"
-target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-Request Now →
-</a>
-
-</div>
-
-<!-- CARD -->
-
-<div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition duration-300 p-8 border border-gray-100 hover:-translate-y-2">
-
-<div class="text-5xl mb-6">📈</div>
-
-<h3 class="text-2xl font-bold mb-4">
-Feasibility Study
-</h3>
-
-<p class="text-gray-600 leading-relaxed mb-8">
-Market analysis, investment feasibility, financial projection, BEP, ROI and complete business planning.
-</p>
-
-<a href="https://wa.me/6282147777570"
-target="_blank"
-class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-xl font-semibold transition">
-Start Planning →
-</a>
-
-</div>
-
-</div>
-
-<!-- CTA -->
-
-<div class="mt-24 rounded-3xl overflow-hidden bg-gradient-to-r from-gray-900 via-gray-800 to-black text-white">
-
-<div class="p-16 text-center">
-
-<h2 class="text-5xl font-bold mb-6">
-Looking for an End-to-End Hospitality Business Partner?
-</h2>
-
-<p class="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-10">
-
-From feasibility studies and investor documents to architecture,
-construction, interior design, commercial kitchens and custom furniture —
-everything is delivered through one integrated ecosystem.
-
-</p>
-
-<div class="flex flex-wrap justify-center gap-6">
-
-<a href="https://wa.me/6282147777570"
-target="_blank"
-class="bg-orange-500 hover:bg-orange-600 text-white px-10 py-5 rounded-xl font-bold text-lg transition">
-
-Schedule Free Consultation
-
-</a>
-
-<a href="https://a-architecture-build.vercel.app/"
-target="_blank"
-class="border-2 border-white hover:bg-white hover:text-black px-10 py-5 rounded-xl font-bold text-lg transition">
-
-Explore Architecture
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- ========================================= -->
-<!-- END PREMIUM BUSINESS ECOSYSTEM -->
-<!-- ========================================= -->
-    <script>
-        let exitPopupFired = false;
-        
-        // Smart fallback logic timer trigger (45 seconds)
-        setTimeout(() => {
-            if (!exitPopupFired) { openExitPopup(); }
-        }, 45000);
-
-        // Detect cursor leave window frame area boundaries
-        document.addEventListener('mouseleave', (e) => {
-            if (!exitPopupFired) { openExitPopup(); }
+  </footer>
+
+  <a class="wa-float" data-wa="Halo F&B Business Builder, saya ingin konsultasi." href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+
+  <script>
+    (function () {
+      var WA = '6282147777570';
+      var wa = function (t) { return 'https://wa.me/' + WA + (t ? '?text=' + encodeURIComponent(t) : ''); };
+      document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa(a.getAttribute('data-wa')); });
+      document.getElementById('yr').textContent = new Date().getFullYear();
+
+      // nav
+      var nav = document.getElementById('nav');
+      var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 40); };
+      onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+      var burger = document.getElementById('burger'), mnav = document.getElementById('mnav');
+      var setMenu = function (open) {
+        mnav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open);
+        burger.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+        document.body.style.overflow = open ? 'hidden' : '';
+      };
+      burger.addEventListener('click', function () { setMenu(!mnav.classList.contains('open')); });
+      mnav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+
+      // reveal
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.1 });
+        els.forEach(function (el) { io.observe(el); });
+      } else { els.forEach(function (el) { el.classList.add('in'); }); }
+
+      // portfolio filter
+      var tabs = document.querySelectorAll('.tabs button');
+      var items = document.querySelectorAll('#cards .card, .card-f');
+      tabs.forEach(function (b) {
+        b.addEventListener('click', function () {
+          tabs.forEach(function (x) { x.classList.toggle('on', x === b); });
+          var f = b.getAttribute('data-f');
+          items.forEach(function (c) { var dc = c.getAttribute('data-c'); c.classList.toggle('hide', f !== 'all' && dc !== 'all' && dc !== f); c.classList.add('in'); });
+          var feat = document.querySelector('.card-f'); feat.style.display = (f === 'all' || f === 'cafe') ? '' : 'none';
         });
+      });
 
-        function openExitPopup() {
-            const popup = document.getElementById('exitPopup');
-            popup.classList.remove('hidden');
-            setTimeout(() => popup.classList.add('opacity-100'), 50);
-            exitPopupFired = true;
-        }
+      // simulator
+      var $ = function (id) { return document.getElementById(id); };
+      var num = function (v) { return parseFloat(String(v).replace(/\./g, '').replace(',', '.')) || 0; };
+      var rp = function (n) {
+        var a = Math.abs(n);
+        if (a >= 1e9) return 'Rp' + (n / 1e9).toLocaleString('id-ID', { maximumFractionDigits: 2 }) + ' M';
+        if (a >= 1e6) return 'Rp' + (n / 1e6).toLocaleString('id-ID', { maximumFractionDigits: 1 }) + ' jt';
+        return 'Rp' + Math.round(n).toLocaleString('id-ID');
+      };
+      var presets = {
+        coffee: { mass: [25000, 3.0, 15], mid: [45000, 2.5, 18], prem: [85000, 2.0, 20] },
+        resto: { mass: [35000, 2.5, 12], mid: [90000, 2.0, 15], prem: [200000, 1.6, 17] },
+        dest: { mass: [40000, 1.6, 15], mid: [75000, 1.4, 18], prem: [150000, 1.2, 20] }
+      };
+      var touched = {};
+      ['sSeat', 'sTurn', 'sSpend', 'sMargin'].forEach(function (id) { $(id).addEventListener('input', function () { touched[id] = true; }); });
+      var applyPreset = function (force) {
+        var p = presets[$('sType').value][$('sSeg').value];
+        if (force || !touched.sSeat) $('sSeat').value = Math.round(num($('sArea').value) / 1.6);
+        if (force || !touched.sSpend) $('sSpend').value = p[0].toLocaleString('id-ID');
+        if (force || !touched.sTurn) $('sTurn').value = String(p[1]).replace('.', ',');
+        if (force || !touched.sMargin) $('sMargin').value = p[2];
+      };
+      var fmtCap = function (el) {
+        var v = num(el.value); if (v) el.value = Math.round(v).toLocaleString('id-ID');
+      };
+      var calc = function () {
+        var cap = num($('sCap').value), seats = num($('sSeat').value), turn = num($('sTurn').value),
+          spend = num($('sSpend').value), m = num($('sMargin').value), days = num($('sDays').value) || 30;
+        var sc = [[0.7, -3], [1, 0], [1.15, 2]];
+        var out = sc.map(function (s) {
+          var cov = seats * turn * s[0];
+          var rev = cov * spend * days;
+          var mm = Math.max(m + s[1], 0) / 100;
+          var net = rev * mm;
+          var bep = net > 0 ? cap / net : Infinity;
+          return { cov: cov, rev: rev, net: net, bep: bep, roi: cap > 0 ? (net * 12 / cap) * 100 : 0 };
+        });
+        var bepTxt = function (b) { if (!isFinite(b)) return 'tidak tercapai'; if (b < 1) return '< 1 bulan'; return (b < 24 ? b.toFixed(1).replace('.', ',') + ' bln' : (b / 12).toFixed(1).replace('.', ',') + ' th'); };
+        out.forEach(function (o, i) {
+          $('c' + i).textContent = Math.round(o.cov).toLocaleString('id-ID');
+          $('o' + i).textContent = rp(o.rev);
+          $('l' + i).textContent = rp(o.net);
+          $('b' + i).textContent = bepTxt(o.bep);
+          $('r' + i).textContent = o.roi.toFixed(0) + '%';
+        });
+        $('rBep').textContent = cap > 0 ? bepTxt(out[1].bep) : '–';
+        var flag = $('rFlag'), msg = '';
+        if (cap > 0 && out[1].bep < 6) msg = 'Balik modal di bawah 6 bulan jarang terjadi di F&B. Periksa lagi asumsi kursi, perputaran, atau modal (sudah termasuk sewa, renovasi, peralatan, dan modal kerja?).';
+        else if (out[1].bep > 48) msg = 'Balik modal lebih dari 4 tahun. Konsep, ukuran, atau struktur modal sebaiknya dikaji ulang. Di sinilah studi kelayakan berperan.';
+        flag.textContent = msg; flag.classList.toggle('show', !!msg);
+        $('simWa').href = wa('Halo F&B Business Builder, saya mencoba simulasi di website:\n\n' +
+          '• Modal: ' + rp(cap) + '\n• Jenis: ' + $('sType').selectedOptions[0].text + ' (' + $('sSeg').selectedOptions[0].text + ')\n' +
+          '• Luas: ' + $('sArea').value + ' m², ' + $('sSeat').value + ' kursi\n' +
+          '• Hasil dasar: omzet ' + rp(out[1].rev) + '/bln, laba ' + rp(out[1].net) + '/bln, balik modal ' + bepTxt(out[1].bep) +
+          '\n\nSaya ingin membahas kelayakannya lebih lanjut.');
+      };
+      $('sCap').addEventListener('blur', function () { fmtCap(this); });
+      $('sSpend').addEventListener('blur', function () { fmtCap(this); });
+      ['sType', 'sSeg'].forEach(function (id) { $(id).addEventListener('change', function () { touched = {}; applyPreset(true); calc(); }); });
+      $('sArea').addEventListener('input', function () { if (!touched.sSeat) $('sSeat').value = Math.round(num(this.value) / 1.6); calc(); });
+      document.getElementById('simForm').addEventListener('input', calc);
+      applyPreset(true); calc();
 
-        function closeExitPopup() {
-            const popup = document.getElementById('exitPopup');
-            popup.classList.remove('opacity-100');
-            setTimeout(() => popup.classList.add('hidden'), 300);
-        }
-    </script>
-
+      // brief
+      document.getElementById('briefForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = function (id) { return $(id).value.trim(); };
+        var lines = ['Halo F&B Business Builder, berikut brief saya:', '',
+          '• Nama: ' + v('bNama'), '• Saya: ' + v('bPeran'), '• Rencana: ' + v('bJenis'), '• Lokasi: ' + v('bKota')];
+        if (v('bModal')) lines.push('• Kisaran modal: ' + v('bModal'));
+        if (v('bCatatan')) lines.push('• Catatan: ' + v('bCatatan'));
+        if ($('bCp').checked) lines.push('', 'Mohon kirimkan juga company profile-nya.');
+        window.open(wa(lines.join('\n')), '_blank', 'noopener');
+      });
+    })();
+  </script>
 </body>
 </html>
